@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T18:10:17+00:00",
- "fip_generated_at": "2026-11-28T12:05:47+00:00",
+ "generated_at": "2026-11-28T23:58:08+00:00",
+ "fip_generated_at": "2026-11-28T23:57:23+00:00",
  "target": "POR",
  "stats": {
-  "requests": 35,
+  "requests": 36,
   "blocked_403": 0,
   "events": 13,
   "fip": {
@@ -12,7 +12,7 @@
    "events": 13,
    "errors": []
   },
-  "fip_age_hours": 6.1,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -24,7 +24,7 @@
    "category": "Major",
    "location": "Acapulco - Mexico",
    "start": "2026-11-21",
-   "end": "2026-11-29",
+   "end": "2026-11-30",
    "status": "live",
    "por_entries": [
     {
@@ -176,7 +176,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-21",
-     "local_time": "11/28/2026 12:09:51 PM"
+     "local_time": "11/28/2026 5:57:20 PM"
     },
     {
      "match_id": "MQ008",
@@ -237,7 +237,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "11/28/2026 12:09:52 PM"
+     "local_time": "11/28/2026 5:57:46 PM"
     },
     {
      "match_id": "WQ014",
@@ -298,7 +298,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "11/28/2026 12:09:52 PM"
+     "local_time": "11/28/2026 5:57:46 PM"
     },
     {
      "match_id": "WQ007",
@@ -359,7 +359,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-11-23",
-     "local_time": "11/28/2026 12:09:53 PM"
+     "local_time": "11/28/2026 5:57:20 PM"
     },
     {
      "match_id": "WD020",
@@ -420,7 +420,7 @@
      "tbd_text": null,
      "day": 5,
      "date": "2026-11-25",
-     "local_time": "11/28/2026 12:09:55 PM"
+     "local_time": "11/28/2026 5:57:49 PM"
     },
     {
      "match_id": "WD010",
@@ -481,7 +481,7 @@
      "tbd_text": null,
      "day": 6,
      "date": "2026-11-26",
-     "local_time": "11/28/2026 12:09:35 PM"
+     "local_time": "11/28/2026 5:56:59 PM"
     },
     {
      "match_id": "WD005",
@@ -542,7 +542,7 @@
      "tbd_text": null,
      "day": 7,
      "date": "2026-11-27",
-     "local_time": "11/28/2026 12:09:35 PM"
+     "local_time": "11/28/2026 5:57:49 PM"
     }
    ],
    "por_draws": [
@@ -855,7 +855,7 @@
     "year": "2026",
     "id": "4801",
     "day": 8,
-    "totalday": 9
+    "totalday": 10
    },
    "warnings": [],
    "registration_text": "Registration Closed",
@@ -982,7 +982,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-25",
-     "local_time": "11/28/2026 7:10:01 PM"
+     "local_time": "11/29/2026 12:57:20 AM"
     }
    ],
    "por_draws": [
@@ -1173,7 +1173,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-27",
-     "local_time": "11/29/2026 1:09:50 AM"
+     "local_time": "11/29/2026 6:58:03 AM"
     },
     {
      "match_id": "MD008",
@@ -1234,7 +1234,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-11-28",
-     "local_time": "11/29/2026 1:10:11 AM"
+     "local_time": "11/29/2026 6:58:04 AM"
     }
    ],
    "por_draws": [
@@ -1354,9 +1354,9 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MD-v8.pdf",
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MD-v9.pdf",
     "MQ": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MQ-v4-1.pdf",
-    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-WD-v2-3.pdf"
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-WD-v3-1.pdf"
    },
    "oop": {
     "year": "2026",
@@ -1467,7 +1467,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-27",
-     "local_time": "11/28/2026 7:09:49 PM"
+     "local_time": "11/29/2026 12:57:44 AM"
     }
    ],
    "por_draws": [
