@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T12:06:38+00:00",
- "fip_generated_at": "2026-11-29T12:05:46+00:00",
+ "generated_at": "2026-11-29T17:06:59+00:00",
+ "fip_generated_at": "2026-11-29T17:05:46+00:00",
  "target": "POR",
  "stats": {
   "requests": 36,
@@ -176,7 +176,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-21",
-     "local_time": "11/29/2026 6:06:09 AM"
+     "local_time": "11/29/2026 11:06:18 AM"
     },
     {
      "match_id": "MQ008",
@@ -237,7 +237,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "11/29/2026 6:06:10 AM"
+     "local_time": "11/29/2026 11:06:19 AM"
     },
     {
      "match_id": "WQ014",
@@ -298,7 +298,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "11/29/2026 6:06:10 AM"
+     "local_time": "11/29/2026 11:06:19 AM"
     },
     {
      "match_id": "WQ007",
@@ -359,7 +359,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-11-23",
-     "local_time": "11/29/2026 6:06:11 AM"
+     "local_time": "11/29/2026 11:06:20 AM"
     },
     {
      "match_id": "WD020",
@@ -420,7 +420,7 @@
      "tbd_text": null,
      "day": 5,
      "date": "2026-11-25",
-     "local_time": "11/29/2026 6:06:12 AM"
+     "local_time": "11/29/2026 11:06:25 AM"
     },
     {
      "match_id": "WD010",
@@ -481,7 +481,7 @@
      "tbd_text": null,
      "day": 6,
      "date": "2026-11-26",
-     "local_time": "11/29/2026 6:06:13 AM"
+     "local_time": "11/29/2026 11:06:26 AM"
     },
     {
      "match_id": "WD005",
@@ -542,7 +542,7 @@
      "tbd_text": null,
      "day": 7,
      "date": "2026-11-27",
-     "local_time": "11/29/2026 6:06:08 AM"
+     "local_time": "11/29/2026 11:06:26 AM"
     }
    ],
    "por_draws": [
@@ -982,7 +982,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-25",
-     "local_time": "11/29/2026 1:06:20 PM"
+     "local_time": "11/29/2026 6:06:18 PM"
     }
    ],
    "por_draws": [
@@ -1173,7 +1173,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-27",
-     "local_time": "11/29/2026 7:06:09 PM"
+     "local_time": "11/30/2026 12:06:50 AM"
     },
     {
      "match_id": "MD008",
@@ -1234,7 +1234,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-11-28",
-     "local_time": "11/29/2026 7:06:12 PM"
+     "local_time": "11/30/2026 12:06:51 AM"
     }
    ],
    "por_draws": [
@@ -1467,7 +1467,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-27",
-     "local_time": "11/29/2026 1:06:20 PM"
+     "local_time": "11/29/2026 6:06:57 PM"
     }
    ],
    "por_draws": [
@@ -1742,12 +1742,12 @@
    "warnings": []
   },
   {
-   "name": "FIP GOLD NAIROBI",
-   "url": "https://www.padelfip.com/events/fip-gold-nairobi-2027/",
-   "slug": "fip-gold-nairobi-2027",
+   "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
+   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
+   "slug": "fip-bronze-comunidad-valenciana-i-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Gold",
-   "location": "Nairobi - Kenya",
+   "category": "Bronze",
+   "location": "Tbc - Spain",
    "start": "2027-01-25",
    "end": "2027-01-31",
    "status": "registration_not_open",
@@ -1760,12 +1760,12 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
-   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
-   "slug": "fip-bronze-comunidad-valenciana-i-2027",
+   "name": "FIP GOLD NAIROBI",
+   "url": "https://www.padelfip.com/events/fip-gold-nairobi-2027/",
+   "slug": "fip-gold-nairobi-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Tbc - Spain",
+   "category": "Gold",
+   "location": "Nairobi - Kenya",
    "start": "2027-01-25",
    "end": "2027-01-31",
    "status": "registration_not_open",
