@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:05:46+00:00",
+ "generated_at": "2026-11-29T17:05:46+00:00",
  "stats": {
   "requests": 35,
   "blocked_403": 0,
@@ -1019,12 +1019,12 @@
    "warnings": []
   },
   {
-   "name": "FIP GOLD NAIROBI",
-   "url": "https://www.padelfip.com/events/fip-gold-nairobi-2027/",
-   "slug": "fip-gold-nairobi-2027",
+   "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
+   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
+   "slug": "fip-bronze-comunidad-valenciana-i-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Gold",
-   "location": "Nairobi - Kenya",
+   "category": "Bronze",
+   "location": "Tbc - Spain",
    "start": "2027-01-25",
    "end": "2027-01-31",
    "status": "registration_not_open",
@@ -1037,12 +1037,12 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
-   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
-   "slug": "fip-bronze-comunidad-valenciana-i-2027",
+   "name": "FIP GOLD NAIROBI",
+   "url": "https://www.padelfip.com/events/fip-gold-nairobi-2027/",
+   "slug": "fip-gold-nairobi-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Tbc - Spain",
+   "category": "Gold",
+   "location": "Nairobi - Kenya",
    "start": "2027-01-25",
    "end": "2027-01-31",
    "status": "registration_not_open",
