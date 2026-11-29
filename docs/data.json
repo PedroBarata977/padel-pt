@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T00:22:26+00:00",
- "fip_generated_at": "2026-11-28T23:57:23+00:00",
+ "generated_at": "2026-11-29T07:06:44+00:00",
+ "fip_generated_at": "2026-11-29T07:05:45+00:00",
  "target": "POR",
  "stats": {
   "requests": 36,
@@ -12,7 +12,7 @@
    "events": 13,
    "errors": []
   },
-  "fip_age_hours": 0.4,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -176,7 +176,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-21",
-     "local_time": "11/28/2026 6:22:03 PM"
+     "local_time": "11/29/2026 1:05:49 AM"
     },
     {
      "match_id": "MQ008",
@@ -237,7 +237,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "11/28/2026 6:22:04 PM"
+     "local_time": "11/29/2026 1:06:11 AM"
     },
     {
      "match_id": "WQ014",
@@ -298,7 +298,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "11/28/2026 6:22:04 PM"
+     "local_time": "11/29/2026 1:06:11 AM"
     },
     {
      "match_id": "WQ007",
@@ -359,7 +359,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-11-23",
-     "local_time": "11/28/2026 6:22:05 PM"
+     "local_time": "11/29/2026 1:06:15 AM"
     },
     {
      "match_id": "WD020",
@@ -420,7 +420,7 @@
      "tbd_text": null,
      "day": 5,
      "date": "2026-11-25",
-     "local_time": "11/28/2026 6:22:01 PM"
+     "local_time": "11/29/2026 1:06:16 AM"
     },
     {
      "match_id": "WD010",
@@ -481,7 +481,7 @@
      "tbd_text": null,
      "day": 6,
      "date": "2026-11-26",
-     "local_time": "11/28/2026 6:22:08 PM"
+     "local_time": "11/29/2026 1:06:17 AM"
     },
     {
      "match_id": "WD005",
@@ -542,7 +542,7 @@
      "tbd_text": null,
      "day": 7,
      "date": "2026-11-27",
-     "local_time": "11/28/2026 6:21:59 PM"
+     "local_time": "11/29/2026 1:06:16 AM"
     }
    ],
    "por_draws": [
@@ -854,7 +854,7 @@
    "oop": {
     "year": "2026",
     "id": "4801",
-    "day": 8,
+    "day": 9,
     "totalday": 10
    },
    "warnings": [],
@@ -982,7 +982,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-25",
-     "local_time": "11/29/2026 1:22:03 AM"
+     "local_time": "11/29/2026 8:06:21 AM"
     }
    ],
    "por_draws": [
@@ -1040,13 +1040,13 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MD-v4.pdf",
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MD-v5.pdf",
     "MQ": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MQ-v7.pdf"
    },
    "oop": {
     "year": "2026",
     "id": "4807",
-    "day": 4,
+    "day": 5,
     "totalday": 5
    },
    "warnings": [],
@@ -1173,7 +1173,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-27",
-     "local_time": "11/29/2026 7:22:21 AM"
+     "local_time": "11/29/2026 2:06:37 PM"
     },
     {
      "match_id": "MD008",
@@ -1234,7 +1234,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-11-28",
-     "local_time": "11/29/2026 7:22:22 AM"
+     "local_time": "11/29/2026 2:06:38 PM"
     }
    ],
    "por_draws": [
@@ -1361,7 +1361,7 @@
    "oop": {
     "year": "2026",
     "id": "4816",
-    "day": 3,
+    "day": 4,
     "totalday": 4
    },
    "warnings": [],
@@ -1467,7 +1467,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-27",
-     "local_time": "11/29/2026 1:22:25 AM"
+     "local_time": "11/29/2026 8:06:42 AM"
     }
    ],
    "por_draws": [
@@ -1527,12 +1527,12 @@
     }
    },
    "draw_pdfs": {
-    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-ROESELARE_-DRAW-WD-v2.pdf"
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-ROESELARE_-DRAW-WD-v3.pdf"
    },
    "oop": {
     "year": "2026",
     "id": "4809",
-    "day": 2,
+    "day": 3,
     "totalday": 3
    },
    "warnings": [],
@@ -1742,12 +1742,12 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
-   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
-   "slug": "fip-bronze-comunidad-valenciana-i-2027",
+   "name": "FIP GOLD NAIROBI",
+   "url": "https://www.padelfip.com/events/fip-gold-nairobi-2027/",
+   "slug": "fip-gold-nairobi-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Tbc - Spain",
+   "category": "Gold",
+   "location": "Nairobi - Kenya",
    "start": "2027-01-25",
    "end": "2027-01-31",
    "status": "registration_not_open",
@@ -1760,12 +1760,12 @@
    "warnings": []
   },
   {
-   "name": "FIP GOLD NAIROBI",
-   "url": "https://www.padelfip.com/events/fip-gold-nairobi-2027/",
-   "slug": "fip-gold-nairobi-2027",
+   "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
+   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
+   "slug": "fip-bronze-comunidad-valenciana-i-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Gold",
-   "location": "Nairobi - Kenya",
+   "category": "Bronze",
+   "location": "Tbc - Spain",
    "start": "2027-01-25",
    "end": "2027-01-31",
    "status": "registration_not_open",
