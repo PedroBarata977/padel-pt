@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T17:05:52+00:00",
+ "generated_at": "2026-11-30T22:05:50+00:00",
  "stats": {
-  "requests": 41,
+  "requests": 39,
   "blocked_403": 0,
   "events": 13,
   "errors": []
@@ -15,7 +15,7 @@
    "category": "Major",
    "location": "Acapulco - Mexico",
    "start": "2026-11-21",
-   "end": "2026-11-30",
+   "end": "2026-12-01",
    "status": "live",
    "por_entries": [
     {
@@ -410,7 +410,7 @@
     "year": "2026",
     "id": "4801",
     "day": 10,
-    "totalday": 10
+    "totalday": 11
    },
    "warnings": [],
    "registration_text": "Registration Closed"
@@ -905,7 +905,10 @@
      "n_teams": 23
     }
    },
-   "draw_pdfs": {},
+   "draw_pdfs": {
+    "MD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-MD.pdf",
+    "WD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-WD.pdf"
+   },
    "oop": null,
    "warnings": [],
    "registration_text": "Registration Closed"
@@ -947,24 +950,6 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE MELBOURNE",
-   "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
-   "slug": "fip-bronze-melbourne-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Melbourne - Australia",
-   "start": "2027-01-11",
-   "end": "2027-01-17",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
    "name": "FIP BRONZE ANTALYA",
    "url": "https://www.padelfip.com/events/fip-bronze-antalya-2027/",
    "slug": "fip-bronze-antalya-2027",
@@ -983,14 +968,14 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP BRONZE MELBOURNE",
+   "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
+   "slug": "fip-bronze-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Caen - France",
-   "start": "2027-01-18",
-   "end": "2027-01-24",
+   "category": "Bronze",
+   "location": "Melbourne - Australia",
+   "start": "2027-01-11",
+   "end": "2027-01-17",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -1007,6 +992,24 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
    "location": "Melbourne - Australia",
+   "start": "2027-01-18",
+   "end": "2027-01-24",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
