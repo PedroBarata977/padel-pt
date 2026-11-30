@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T22:05:46+00:00",
+ "generated_at": "2026-11-30T07:05:50+00:00",
  "stats": {
-  "requests": 35,
+  "requests": 39,
   "blocked_403": 0,
   "events": 13,
   "errors": []
@@ -409,7 +409,7 @@
    "oop": {
     "year": "2026",
     "id": "4801",
-    "day": 9,
+    "day": 10,
     "totalday": 10
    },
    "warnings": [],
@@ -424,7 +424,7 @@
    "location": "Roeselare  - Belgium",
    "start": "2026-11-25",
    "end": "2026-11-29",
-   "status": "live",
+   "status": "finished",
    "por_entries": [
     {
      "section": "main",
@@ -523,7 +523,7 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MD-v5.pdf",
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MD-v6.pdf",
     "MQ": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MQ-v7.pdf"
    },
    "oop": {
@@ -544,7 +544,7 @@
    "location": "Phuket - Thailand",
    "start": "2026-11-26",
    "end": "2026-11-29",
-   "status": "live",
+   "status": "finished",
    "por_entries": [
     {
      "section": "main",
@@ -705,9 +705,9 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MD-v9.pdf",
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MD-v10.pdf",
     "MQ": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MQ-v4-1.pdf",
-    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-WD-v3-1.pdf"
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-WD-v4-1.pdf"
    },
    "oop": {
     "year": "2026",
@@ -727,7 +727,7 @@
    "location": "Roeselare  - Belgium",
    "start": "2026-11-27",
    "end": "2026-11-29",
-   "status": "live",
+   "status": "finished",
    "por_entries": [
     {
      "section": "main",
@@ -808,7 +808,7 @@
     }
    },
    "draw_pdfs": {
-    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-ROESELARE_-DRAW-WD-v3.pdf"
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-ROESELARE_-DRAW-WD-v4.pdf"
    },
    "oop": {
     "year": "2026",
@@ -983,12 +983,12 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER MELBOURNE",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
@@ -1001,12 +1001,12 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER MELBOURNE",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
