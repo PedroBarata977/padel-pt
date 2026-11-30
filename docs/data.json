@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-29T23:55:26+00:00",
- "fip_generated_at": "2026-11-29T22:05:46+00:00",
+ "generated_at": "2026-11-30T07:06:41+00:00",
+ "fip_generated_at": "2026-11-30T07:05:50+00:00",
  "target": "POR",
  "stats": {
-  "requests": 36,
+  "requests": 24,
   "blocked_403": 0,
   "events": 13,
   "fip": {
-   "requests": 35,
+   "requests": 39,
    "blocked_403": 0,
    "events": 13,
    "errors": []
   },
-  "fip_age_hours": 1.8,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -176,7 +176,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-21",
-     "local_time": "11/29/2026 5:54:31 PM"
+     "local_time": "11/30/2026 1:05:56 AM"
     },
     {
      "match_id": "MQ008",
@@ -237,7 +237,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "11/29/2026 5:54:38 PM"
+     "local_time": "11/30/2026 1:06:20 AM"
     },
     {
      "match_id": "WQ014",
@@ -298,7 +298,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "11/29/2026 5:54:38 PM"
+     "local_time": "11/30/2026 1:06:20 AM"
     },
     {
      "match_id": "WQ007",
@@ -359,7 +359,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-11-23",
-     "local_time": "11/29/2026 5:54:55 PM"
+     "local_time": "11/30/2026 1:06:23 AM"
     },
     {
      "match_id": "WD020",
@@ -420,7 +420,7 @@
      "tbd_text": null,
      "day": 5,
      "date": "2026-11-25",
-     "local_time": "11/29/2026 5:54:16 PM"
+     "local_time": "11/30/2026 1:06:24 AM"
     },
     {
      "match_id": "WD010",
@@ -481,7 +481,7 @@
      "tbd_text": null,
      "day": 6,
      "date": "2026-11-26",
-     "local_time": "11/29/2026 5:54:38 PM"
+     "local_time": "11/30/2026 1:06:25 AM"
     },
     {
      "match_id": "WD005",
@@ -542,7 +542,7 @@
      "tbd_text": null,
      "day": 7,
      "date": "2026-11-27",
-     "local_time": "11/29/2026 5:54:17 PM"
+     "local_time": "11/30/2026 1:06:26 AM"
     }
    ],
    "por_draws": [
@@ -854,7 +854,7 @@
    "oop": {
     "year": "2026",
     "id": "4801",
-    "day": 9,
+    "day": 10,
     "totalday": 10
    },
    "warnings": [],
@@ -876,7 +876,7 @@
    "location": "Roeselare  - Belgium",
    "start": "2026-11-25",
    "end": "2026-11-29",
-   "status": "live",
+   "status": "finished",
    "por_entries": [
     {
      "section": "main",
@@ -922,69 +922,7 @@
      "draw_type": "MQ"
     }
    ],
-   "por_matches": [
-    {
-     "match_id": "MQ026",
-     "court": "Court 2",
-     "slot": "Not before 6:00 PM",
-     "gender": "Men's Qualifying",
-     "round": "Q1",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "C. Lalmand",
-         "nat": "BEL",
-         "tag": ""
-        },
-        {
-         "name": "L. Degeling",
-         "nat": "BEL",
-         "tag": "WC"
-        }
-       ],
-       "seed": "WC",
-       "sets": [
-        "6",
-        "6",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "L. De Rouck",
-         "nat": "BEL",
-         "tag": ""
-        },
-        {
-         "name": "N. Baptista",
-         "nat": "POR",
-         "tag": "ALT"
-        }
-       ],
-       "seed": "ALT",
-       "sets": [
-        "2",
-        "1",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": null,
-     "winner": 0,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 1,
-     "date": "2026-11-25",
-     "local_time": "11/30/2026 12:54:51 AM"
-    }
-   ],
+   "por_matches": [],
    "por_draws": [
     {
      "players": [
@@ -1040,7 +978,7 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MD-v5.pdf",
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MD-v6.pdf",
     "MQ": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-SILVER-ROESELARE_-DRAW-MQ-v7.pdf"
    },
    "oop": {
@@ -1054,8 +992,7 @@
    "ms_draws": {
     "MD": 32,
     "MQ": 31
-   },
-   "matchscorer_id": "FIP-2026-4807"
+   }
   },
   {
    "name": "FIP BRONZE HIGH VELOCITY PHUKET",
@@ -1066,7 +1003,7 @@
    "location": "Phuket - Thailand",
    "start": "2026-11-26",
    "end": "2026-11-29",
-   "status": "live",
+   "status": "finished",
    "por_entries": [
     {
      "section": "main",
@@ -1113,130 +1050,7 @@
      "draw_type": "MQ"
     }
    ],
-   "por_matches": [
-    {
-     "match_id": "MD016",
-     "court": "Court 5",
-     "slot": "Not before 3:30 PM",
-     "gender": "Men",
-     "round": "Round of 32",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "A. Sans",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "G. Nunes",
-         "nat": "POR",
-         "tag": "1"
-        }
-       ],
-       "seed": "1",
-       "sets": [
-        "6",
-        "6",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "R. Gomi",
-         "nat": "JPN",
-         "tag": ""
-        },
-        {
-         "name": "N. Veerathammasorn",
-         "nat": "THA",
-         "tag": "LL"
-        }
-       ],
-       "seed": "LL",
-       "sets": [
-        "2",
-        "0",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": null,
-     "winner": 0,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 2,
-     "date": "2026-11-27",
-     "local_time": "11/30/2026 6:55:17 AM"
-    },
-    {
-     "match_id": "MD008",
-     "court": "Court 6",
-     "slot": "Followed by",
-     "gender": "Men",
-     "round": "Round of 16",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "A. Sans",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "G. Nunes",
-         "nat": "POR",
-         "tag": "1"
-        }
-       ],
-       "seed": "1",
-       "sets": [
-        "5",
-        "1",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "C. Dollimore",
-         "nat": "GBR",
-         "tag": ""
-        },
-        {
-         "name": "F. Fernandez Meaca",
-         "nat": "ESP",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "7",
-        "6",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": null,
-     "winner": 1,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 3,
-     "date": "2026-11-28",
-     "local_time": "11/30/2026 6:55:18 AM"
-    }
-   ],
+   "por_matches": [],
    "por_draws": [
     {
      "players": [
@@ -1354,9 +1168,9 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MD-v9.pdf",
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MD-v10.pdf",
     "MQ": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-MQ-v4-1.pdf",
-    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-WD-v3-1.pdf"
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-HIGH-VELOCITY-PHUKET_-DRAW-WD-v4-1.pdf"
    },
    "oop": {
     "year": "2026",
@@ -1370,8 +1184,7 @@
     "MD": 32,
     "MQ": 16,
     "WD": 22
-   },
-   "matchscorer_id": "FIP-2026-4816"
+   }
   },
   {
    "name": "FIP BRONZE ROESELARE",
@@ -1382,7 +1195,7 @@
    "location": "Roeselare  - Belgium",
    "start": "2026-11-27",
    "end": "2026-11-29",
-   "status": "live",
+   "status": "finished",
    "por_entries": [
     {
      "section": "main",
@@ -1407,69 +1220,7 @@
      "draw_type": "WD"
     }
    ],
-   "por_matches": [
-    {
-     "match_id": "WD021",
-     "court": "Center Court",
-     "slot": "Starting at 10:00 AM",
-     "gender": "Women",
-     "round": "Round of 32",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "L. Dionisio Laureano",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "C. Ntanou",
-         "nat": "GRE",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "3",
-        "6",
-        "6"
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "M. Francisca Santos",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "L. Martorell Gruwez",
-         "nat": "ESP",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "6",
-        "3",
-        "3"
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": null,
-     "winner": 0,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 1,
-     "date": "2026-11-27",
-     "local_time": "11/30/2026 12:55:25 AM"
-    }
-   ],
+   "por_matches": [],
    "por_draws": [
     {
      "players": [
@@ -1527,7 +1278,7 @@
     }
    },
    "draw_pdfs": {
-    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-ROESELARE_-DRAW-WD-v3.pdf"
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/FIP-BRONZE-ROESELARE_-DRAW-WD-v4.pdf"
    },
    "oop": {
     "year": "2026",
@@ -1539,8 +1290,7 @@
    "registration_text": "Registration Closed",
    "ms_draws": {
     "WD": 30
-   },
-   "matchscorer_id": "FIP-2026-4809"
+   }
   },
   {
    "name": "CUPRA FIP FINALS",
@@ -1706,12 +1456,12 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER MELBOURNE",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
@@ -1724,12 +1474,12 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER MELBOURNE",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
