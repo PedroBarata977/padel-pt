@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T12:05:51+00:00",
+ "generated_at": "2026-11-30T17:05:52+00:00",
  "stats": {
-  "requests": 40,
+  "requests": 41,
   "blocked_403": 0,
   "events": 13,
   "errors": []
@@ -872,7 +872,7 @@
     },
     {
      "section": "waiting",
-     "pos": 7,
+     "pos": 6,
      "mark": "",
      "players": [
       {
@@ -895,13 +895,13 @@
    "por_draws": [],
    "entry_lists": {
     "M": {
-     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/09/Entry-list-Cupra-Fip-Finals-2026-M.pdf",
-     "updated": "27/11/2026 h 09:35 pm",
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/09/Entry-list-Cupra-Fip-Finals-2026-M-v2.pdf",
+     "updated": "30/11/2026 h 02:35 pm",
      "n_teams": 29
     },
     "W": {
-     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/09/Entry-list-Cupra-Fip-Finals-2026-W-v2.pdf",
-     "updated": "30/11/2026 h 11:37 am",
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/09/Entry-list-Cupra-Fip-Finals-2026-W-v3.pdf",
+     "updated": "30/11/2026 h 02:35 pm",
      "n_teams": 23
     }
    },
