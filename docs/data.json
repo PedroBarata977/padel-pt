@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T09:53:37+00:00",
- "fip_generated_at": "2026-12-01T07:05:25+00:00",
+ "generated_at": "2026-12-01T12:06:07+00:00",
+ "fip_generated_at": "2026-12-01T12:05:26+00:00",
  "target": "POR",
  "stats": {
-  "requests": 16,
+  "requests": 5,
   "blocked_403": 0,
   "events": 10,
   "fip": {
@@ -12,7 +12,7 @@
    "events": 10,
    "errors": []
   },
-  "fip_age_hours": 2.8,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -24,8 +24,8 @@
    "category": "Major",
    "location": "Acapulco - Mexico",
    "start": "2026-11-21",
-   "end": "2026-12-01",
-   "status": "live",
+   "end": "2026-11-30",
+   "status": "finished",
    "por_entries": [
     {
      "section": "qualy",
@@ -116,435 +116,7 @@
      "draw_type": "WQ"
     }
    ],
-   "por_matches": [
-    {
-     "match_id": "MQ017",
-     "court": "CANCHA 5ta AVENIDA",
-     "slot": "Starting at 4:00 PM",
-     "gender": "Men's Qualifying",
-     "round": "Q1",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "P. Araujo",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "P. Graca",
-         "nat": "POR",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "6",
-        "4",
-        "5"
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "N. Deus",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "M. Deus",
-         "nat": "POR",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "4",
-        "6",
-        "7"
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:01",
-     "winner": 1,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 1,
-     "date": "2026-11-21",
-     "local_time": "12/1/2026 3:52:30 AM"
-    },
-    {
-     "match_id": "MQ008",
-     "court": "CANCHA 5ta AVENIDA",
-     "slot": "Starting at 5:00 PM",
-     "gender": "Men's Qualifying",
-     "round": "Q2",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "M. Aragon Herrera",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "A. Roglan Pons",
-         "nat": "ESP",
-         "tag": "1"
-        }
-       ],
-       "seed": "1",
-       "sets": [
-        "6",
-        "7",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "N. Deus",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "M. Deus",
-         "nat": "POR",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "3",
-        "68",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:51",
-     "winner": 0,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 2,
-     "date": "2026-11-22",
-     "local_time": "12/1/2026 3:52:34 AM"
-    },
-    {
-     "match_id": "WQ014",
-     "court": "CANCHA GEMELA 1",
-     "slot": "Starting at 4:00 PM",
-     "gender": "Women's Qualifying",
-     "round": "Q1",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "M. Marques Fernandes",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "P. Ribeiro",
-         "nat": "POR",
-         "tag": "7"
-        }
-       ],
-       "seed": "7",
-       "sets": [
-        "6",
-        "7",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "I. Perches Arredondo",
-         "nat": "MEX",
-         "tag": ""
-        },
-        {
-         "name": "N. Blanco",
-         "nat": "MEX",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "4",
-        "5",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:22",
-     "winner": 0,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 2,
-     "date": "2026-11-22",
-     "local_time": "12/1/2026 3:52:34 AM"
-    },
-    {
-     "match_id": "WQ007",
-     "court": "CANCHA 5ta AVENIDA",
-     "slot": "Starting at 4:00 PM",
-     "gender": "Women's Qualifying",
-     "round": "Q2",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "M. Marques Fernandes",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "P. Ribeiro",
-         "nat": "POR",
-         "tag": "7"
-        }
-       ],
-       "seed": "7",
-       "sets": [
-        "2",
-        "61",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "C. Rose",
-         "nat": "GBR",
-         "tag": ""
-        },
-        {
-         "name": "B. Luttikhuis",
-         "nat": "NED",
-         "tag": "2"
-        }
-       ],
-       "seed": "2",
-       "sets": [
-        "6",
-        "7",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:17",
-     "winner": 1,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 3,
-     "date": "2026-11-23",
-     "local_time": "12/1/2026 3:53:15 AM"
-    },
-    {
-     "match_id": "WD020",
-     "court": "CANCHA ESTADIO",
-     "slot": "Followed by",
-     "gender": "Women",
-     "round": "Round of 32",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "M. Ortega Gallego",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "S. Araujo",
-         "nat": "POR",
-         "tag": "5"
-        }
-       ],
-       "seed": "5",
-       "sets": [
-        "6",
-        "7",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "C. Carrascosa Cazorla",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "M. Fernandez Garcia",
-         "nat": "ESP",
-         "tag": "Q"
-        }
-       ],
-       "seed": "Q",
-       "sets": [
-        "2",
-        "5",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:21",
-     "winner": 0,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 5,
-     "date": "2026-11-25",
-     "local_time": "12/1/2026 3:52:55 AM"
-    },
-    {
-     "match_id": "WD010",
-     "court": "CANCHA MIFEL",
-     "slot": "Followed by",
-     "gender": "Women",
-     "round": "Round of 16",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "M. Ortega Gallego",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "S. Araujo",
-         "nat": "POR",
-         "tag": "5"
-        }
-       ],
-       "seed": "5",
-       "sets": [
-        "6",
-        "6",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "J. Montes Cabruja",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "M. Barrera De La Fuente",
-         "nat": "ESP",
-         "tag": "15"
-        }
-       ],
-       "seed": "15",
-       "sets": [
-        "4",
-        "4",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:27",
-     "winner": 0,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 6,
-     "date": "2026-11-26",
-     "local_time": "12/1/2026 3:53:21 AM"
-    },
-    {
-     "match_id": "WD005",
-     "court": "CANCHA CALIENTE",
-     "slot": "Followed by",
-     "gender": "Women",
-     "round": "Quarterfinals",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "M. Ortega Gallego",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "S. Araujo",
-         "nat": "POR",
-         "tag": "5"
-        }
-       ],
-       "seed": "5",
-       "sets": [
-        "2",
-        "1",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "M. Calvo Santamaria",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "C. Fernandez Sanchez",
-         "nat": "ESP",
-         "tag": "4"
-        }
-       ],
-       "seed": "4",
-       "sets": [
-        "6",
-        "6",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:14",
-     "winner": 1,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 7,
-     "date": "2026-11-27",
-     "local_time": "12/1/2026 3:53:30 AM"
-    }
-   ],
+   "por_matches": [],
    "por_draws": [
     {
      "players": [
@@ -854,8 +426,8 @@
    "oop": {
     "year": "2026",
     "id": "4801",
-    "day": 11,
-    "totalday": 11
+    "day": 10,
+    "totalday": 10
    },
    "warnings": [],
    "registration_text": "Registration Closed",
@@ -864,8 +436,7 @@
     "MQ": 24,
     "WD": 40,
     "WQ": 15
-   },
-   "matchscorer_id": "FIP-2026-4801"
+   }
   },
   {
    "name": "CUPRA FIP FINALS",
@@ -998,7 +569,7 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE MELBOURNE",
+   "name": "FIP BRONZE MELBOURNE PADEL OPEN",
    "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
    "slug": "fip-bronze-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
@@ -1034,7 +605,7 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER MELBOURNE",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
    "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
    "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
