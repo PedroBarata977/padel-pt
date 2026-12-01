@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:06:01+00:00",
+ "generated_at": "2026-12-01T09:53:37+00:00",
  "fip_generated_at": "2026-12-01T07:05:25+00:00",
  "target": "POR",
  "stats": {
@@ -12,7 +12,7 @@
    "events": 10,
    "errors": []
   },
-  "fip_age_hours": 0.0,
+  "fip_age_hours": 2.8,
   "errors": []
  },
  "events": [
@@ -176,7 +176,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-11-21",
-     "local_time": "12/1/2026 1:05:51 AM"
+     "local_time": "12/1/2026 3:52:30 AM"
     },
     {
      "match_id": "MQ008",
@@ -237,7 +237,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "12/1/2026 1:05:52 AM"
+     "local_time": "12/1/2026 3:52:34 AM"
     },
     {
      "match_id": "WQ014",
@@ -298,7 +298,7 @@
      "tbd_text": null,
      "day": 2,
      "date": "2026-11-22",
-     "local_time": "12/1/2026 1:05:52 AM"
+     "local_time": "12/1/2026 3:52:34 AM"
     },
     {
      "match_id": "WQ007",
@@ -359,7 +359,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-11-23",
-     "local_time": "12/1/2026 1:05:53 AM"
+     "local_time": "12/1/2026 3:53:15 AM"
     },
     {
      "match_id": "WD020",
@@ -420,7 +420,7 @@
      "tbd_text": null,
      "day": 5,
      "date": "2026-11-25",
-     "local_time": "12/1/2026 1:05:54 AM"
+     "local_time": "12/1/2026 3:52:55 AM"
     },
     {
      "match_id": "WD010",
@@ -481,7 +481,7 @@
      "tbd_text": null,
      "day": 6,
      "date": "2026-11-26",
-     "local_time": "12/1/2026 1:05:57 AM"
+     "local_time": "12/1/2026 3:53:21 AM"
     },
     {
      "match_id": "WD005",
@@ -542,7 +542,7 @@
      "tbd_text": null,
      "day": 7,
      "date": "2026-11-27",
-     "local_time": "12/1/2026 1:05:57 AM"
+     "local_time": "12/1/2026 3:53:30 AM"
     }
    ],
    "por_draws": [
