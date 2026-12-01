@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T12:05:26+00:00",
+ "generated_at": "2026-12-01T17:05:34+00:00",
  "stats": {
-  "requests": 18,
+  "requests": 27,
   "blocked_403": 0,
   "events": 10,
   "errors": []
@@ -536,14 +536,22 @@
    "location": "Punta del Este - Uruguay",
    "start": "2027-01-04",
    "end": "2027-01-10",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP BRONZE MELBOURNE PADEL OPEN",
@@ -554,14 +562,22 @@
    "location": "Melbourne - Australia",
    "start": "2027-01-11",
    "end": "2027-01-17",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP BRONZE ANTALYA",
@@ -572,14 +588,22 @@
    "location": "Antalya - Turkey",
    "start": "2027-01-11",
    "end": "2027-01-17",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
