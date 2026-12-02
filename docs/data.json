@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T07:47:11+00:00",
- "fip_generated_at": "2026-12-02T07:05:24+00:00",
+ "generated_at": "2026-12-02T12:05:54+00:00",
+ "fip_generated_at": "2026-12-02T12:05:26+00:00",
  "target": "POR",
  "stats": {
-  "requests": 0,
+  "requests": 7,
   "blocked_403": 0,
   "events": 9,
   "fip": {
@@ -12,7 +12,7 @@
    "events": 9,
    "errors": []
   },
-  "fip_age_hours": 0.7,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -45,7 +45,8 @@
      ],
      "pr": false,
      "team_points": null,
-     "gender": "M"
+     "gender": "M",
+     "draw_status": "out"
     },
     {
      "section": "main",
@@ -65,7 +66,9 @@
      ],
      "pr": false,
      "team_points": null,
-     "gender": "W"
+     "gender": "W",
+     "draw_status": "in_draw",
+     "draw_type": "WD"
     },
     {
      "section": "waiting",
@@ -85,10 +88,73 @@
      ],
      "pr": false,
      "team_points": null,
-     "gender": "W"
+     "gender": "W",
+     "draw_status": "out"
     }
    ],
-   "por_matches": [],
+   "por_matches": [
+    {
+     "match_id": "WD011",
+     "court": "Central Court",
+     "slot": "Followed by",
+     "gender": "Women",
+     "round": "Round of 16",
+     "teams": [
+      {
+       "players": [
+        {
+         "name": "C. Santos",
+         "nat": "POR",
+         "tag": ""
+        },
+        {
+         "name": "T. Navarro lopez-Barajas",
+         "nat": "ESP",
+         "tag": ""
+        }
+       ],
+       "seed": "",
+       "sets": [
+        null,
+        null,
+        null
+       ],
+       "points": null,
+       "serving": false
+      },
+      {
+       "players": [
+        {
+         "name": "C. Escacena Montero",
+         "nat": "ESP",
+         "tag": ""
+        },
+        {
+         "name": "A. Osoro Ulrich",
+         "nat": "ARG",
+         "tag": "4"
+        }
+       ],
+       "seed": "4",
+       "sets": [
+        null,
+        null,
+        null
+       ],
+       "points": null,
+       "serving": false
+      }
+     ],
+     "status": "scheduled",
+     "duration": null,
+     "winner": null,
+     "tbd": false,
+     "tbd_text": null,
+     "day": 1,
+     "date": "2026-12-03",
+     "local_time": "12/2/2026 1:05:51 PM"
+    }
+   ],
    "por_draws": [],
    "entry_lists": {
     "M": {
@@ -103,12 +169,22 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-MD.pdf",
+    "MD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-MD-v3.pdf",
     "WD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-WD-v2.pdf"
    },
-   "oop": null,
+   "oop": {
+    "year": "2026",
+    "id": "4904",
+    "day": 1,
+    "totalday": 4
+   },
    "warnings": [],
-   "registration_text": "Registration Closed"
+   "registration_text": "Registration Closed",
+   "ms_draws": {
+    "MD": 14,
+    "WD": 15
+   },
+   "matchscorer_id": "FIP-2026-4904"
   },
   {
    "name": "PREMIER PADEL FINALS",
@@ -207,12 +283,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
@@ -225,12 +301,12 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
