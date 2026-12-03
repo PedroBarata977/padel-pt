@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-02T22:05:54+00:00",
- "fip_generated_at": "2026-12-02T22:05:28+00:00",
+ "generated_at": "2026-12-03T07:05:53+00:00",
+ "fip_generated_at": "2026-12-03T07:05:25+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
   "blocked_403": 0,
-  "events": 9,
+  "events": 11,
   "fip": {
    "requests": 20,
    "blocked_403": 0,
-   "events": 9,
+   "events": 11,
    "errors": []
   },
   "fip_age_hours": 0.0,
@@ -25,7 +25,7 @@
    "location": "Tarragona - Spain",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "status": "registration_closed",
+   "status": "live",
    "por_entries": [
     {
      "section": "waiting",
@@ -152,10 +152,47 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-03",
-     "local_time": "12/2/2026 11:05:52 PM"
+     "local_time": "12/3/2026 8:05:48 AM"
     }
    ],
-   "por_draws": [],
+   "por_draws": [
+    {
+     "players": [
+      {
+       "name": "Clarinha Santos",
+       "nat": "POR"
+      },
+      {
+       "name": "Teresa Navarro lopez-Barajas",
+       "nat": "Spain"
+      }
+     ],
+     "seed": "",
+     "matches": [
+      {
+       "round": "Oitavos",
+       "opponent": [
+        {
+         "name": "Claudia Escacena Montero",
+         "nat": "Spain"
+        },
+        {
+         "name": "Aranzazu Osoro Ulrich",
+         "nat": "Argentina"
+        }
+       ],
+       "opponent_seed": "4",
+       "sets": [],
+       "opponent_sets": [],
+       "won": false,
+       "lost": false
+      }
+     ],
+     "status": "em prova",
+     "draw": "WD",
+     "draw_label": "Feminino · Quadro principal"
+    }
+   ],
    "entry_lists": {
     "M": {
      "pdf": "https://www.padelfip.com/wp-content/uploads/2026/09/Entry-list-Cupra-Fip-Finals-2026-M-v2.pdf",
@@ -231,12 +268,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE ANTALYA",
-   "url": "https://www.padelfip.com/events/fip-bronze-antalya-2027/",
-   "slug": "fip-bronze-antalya-2027",
+   "name": "FIP BRONZE MELBOURNE PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
+   "slug": "fip-bronze-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Antalya - Turkey",
+   "location": "Melbourne - Australia",
    "start": "2027-01-11",
    "end": "2027-01-17",
    "status": "registration_open",
@@ -257,12 +294,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE MELBOURNE PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
-   "slug": "fip-bronze-melbourne-2027",
+   "name": "FIP BRONZE ANTALYA",
+   "url": "https://www.padelfip.com/events/fip-bronze-antalya-2027/",
+   "slug": "fip-bronze-antalya-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Melbourne - Australia",
+   "location": "Antalya - Turkey",
    "start": "2027-01-11",
    "end": "2027-01-17",
    "status": "registration_open",
@@ -345,6 +382,42 @@
    "location": "Nairobi - Kenya",
    "start": "2027-01-25",
    "end": "2027-01-31",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
+   "slug": "fip-bronze-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Madeira - Portugal",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP SILVER DUBAI",
+   "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
+   "slug": "fip-silver-dubai-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Dubai - United Arab Emirates",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
