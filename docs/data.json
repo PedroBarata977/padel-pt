@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-03T12:06:02+00:00",
- "fip_generated_at": "2026-12-03T12:05:25+00:00",
+ "generated_at": "2026-12-03T17:05:55+00:00",
+ "fip_generated_at": "2026-12-03T17:05:27+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
   "blocked_403": 0,
-  "events": 12,
+  "events": 14,
   "fip": {
    "requests": 20,
    "blocked_403": 0,
-   "events": 12,
+   "events": 14,
    "errors": []
   },
   "fip_age_hours": 0.0,
@@ -115,8 +115,8 @@
        ],
        "seed": "",
        "sets": [
-        null,
-        null,
+        "4",
+        "1",
         null
        ],
        "points": null,
@@ -137,22 +137,22 @@
        ],
        "seed": "4",
        "sets": [
-        null,
-        null,
+        "6",
+        "6",
         null
        ],
        "points": null,
        "serving": false
       }
      ],
-     "status": "scheduled",
-     "duration": null,
-     "winner": null,
+     "status": "completed",
+     "duration": "00:55",
+     "winner": 1,
      "tbd": false,
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-03",
-     "local_time": "12/3/2026 1:05:07 PM"
+     "local_time": "12/3/2026 6:05:52 PM"
     }
    ],
    "por_draws": [
@@ -182,13 +182,19 @@
         }
        ],
        "opponent_seed": "4",
-       "sets": [],
-       "opponent_sets": [],
+       "sets": [
+        "4",
+        "1"
+       ],
+       "opponent_sets": [
+        "6",
+        "6"
+       ],
        "won": false,
-       "lost": false
+       "lost": true
       }
      ],
-     "status": "em prova",
+     "status": "eliminado",
      "draw": "WD",
      "draw_label": "Feminino · Quadro principal"
     }
@@ -356,6 +362,24 @@
    "warnings": []
   },
   {
+   "name": "FIP SILVER NOLA",
+   "url": "https://www.padelfip.com/events/fip-silver-nola-2027/",
+   "slug": "fip-silver-nola-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Nola - Italy",
+   "start": "2027-01-25",
+   "end": "2027-01-31",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
    "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
    "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
    "slug": "fip-bronze-comunidad-valenciana-i-2027",
@@ -398,6 +422,24 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "Madeira - Portugal",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE SIRACUSA",
+   "url": "https://www.padelfip.com/events/fip-bronze-siracusa-2027/",
+   "slug": "fip-bronze-siracusa-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Siracusa - Italy",
    "start": "2027-02-01",
    "end": "2027-02-07",
    "status": "registration_not_open",
