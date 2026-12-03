@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:05:53+00:00",
+ "generated_at": "2026-12-03T10:05:08+00:00",
  "fip_generated_at": "2026-12-03T07:05:25+00:00",
  "target": "POR",
  "stats": {
@@ -12,7 +12,7 @@
    "events": 11,
    "errors": []
   },
-  "fip_age_hours": 0.0,
+  "fip_age_hours": 3.0,
   "errors": []
  },
  "events": [
@@ -152,7 +152,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-03",
-     "local_time": "12/3/2026 8:05:48 AM"
+     "local_time": "12/3/2026 11:04:33 AM"
     }
    ],
    "por_draws": [
@@ -218,8 +218,8 @@
    "warnings": [],
    "registration_text": "Registration Closed",
    "ms_draws": {
-    "MD": 14,
-    "WD": 15
+    "MD": 16,
+    "WD": 16
    },
    "matchscorer_id": "FIP-2026-4904"
   },
