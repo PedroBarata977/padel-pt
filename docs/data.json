@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T22:05:54+00:00",
- "fip_generated_at": "2026-12-03T22:05:26+00:00",
+ "generated_at": "2026-12-04T07:05:49+00:00",
+ "fip_generated_at": "2026-12-04T07:05:25+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
@@ -152,7 +152,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-03",
-     "local_time": "12/3/2026 11:05:30 PM"
+     "local_time": "12/4/2026 8:05:47 AM"
     }
    ],
    "por_draws": [
@@ -212,13 +212,13 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-MD-v4.pdf",
-    "WD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-WD-v3.pdf"
+    "MD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-MD-v5.pdf",
+    "WD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-WD-v4.pdf"
    },
    "oop": {
     "year": "2026",
     "id": "4904",
-    "day": 1,
+    "day": 2,
     "totalday": 4
    },
    "warnings": [],
@@ -326,24 +326,6 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Caen - France",
-   "start": "2027-01-18",
-   "end": "2027-01-24",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
    "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
    "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
    "slug": "fip-silver-melbourne-2027",
@@ -362,14 +344,14 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER NOLA",
-   "url": "https://www.padelfip.com/events/fip-silver-nola-2027/",
-   "slug": "fip-silver-nola-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Nola - Italy",
-   "start": "2027-01-25",
-   "end": "2027-01-31",
+   "location": "Caen - France",
+   "start": "2027-01-18",
+   "end": "2027-01-24",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -404,6 +386,24 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Gold",
    "location": "Nairobi - Kenya",
+   "start": "2027-01-25",
+   "end": "2027-01-31",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP SILVER NOLA",
+   "url": "https://www.padelfip.com/events/fip-silver-nola-2027/",
+   "slug": "fip-silver-nola-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Nola - Italy",
    "start": "2027-01-25",
    "end": "2027-01-31",
    "status": "registration_not_open",
