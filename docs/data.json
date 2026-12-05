@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:05:54+00:00",
+ "generated_at": "2026-12-05T04:13:51+00:00",
  "fip_generated_at": "2026-12-04T22:05:26+00:00",
  "target": "POR",
  "stats": {
@@ -12,7 +12,7 @@
    "events": 14,
    "errors": []
   },
-  "fip_age_hours": 1.0,
+  "fip_age_hours": 6.1,
   "errors": []
  },
  "events": [
@@ -152,7 +152,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-03",
-     "local_time": "12/5/2026 12:05:52 AM"
+     "local_time": "12/5/2026 5:13:48 AM"
     }
    ],
    "por_draws": [
