@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T07:05:48+00:00",
- "fip_generated_at": "2026-12-06T07:05:24+00:00",
+ "generated_at": "2026-12-06T12:05:50+00:00",
+ "fip_generated_at": "2026-12-06T12:05:25+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
@@ -152,7 +152,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-03",
-     "local_time": "12/6/2026 8:04:49 AM"
+     "local_time": "12/6/2026 1:04:51 PM"
     }
    ],
    "por_draws": [
