@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T13:09:17+00:00",
- "fip_generated_at": "2026-12-06T12:05:25+00:00",
+ "generated_at": "2026-12-06T17:05:57+00:00",
+ "fip_generated_at": "2026-12-06T17:05:24+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
@@ -12,7 +12,7 @@
    "events": 14,
    "errors": []
   },
-  "fip_age_hours": 1.1,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -152,7 +152,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-03",
-     "local_time": "12/6/2026 2:08:21 PM"
+     "local_time": "12/6/2026 6:04:55 PM"
     }
    ],
    "por_draws": [
@@ -212,8 +212,8 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-MD-v7.pdf",
-    "WD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-WD-v6.pdf"
+    "MD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-MD-v8.pdf",
+    "WD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-WD-v7.pdf"
    },
    "oop": {
     "year": "2026",
