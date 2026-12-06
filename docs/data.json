@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T21:43:55+00:00",
- "fip_generated_at": "2026-12-06T17:05:24+00:00",
+ "generated_at": "2026-12-06T22:05:51+00:00",
+ "fip_generated_at": "2026-12-06T22:05:24+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
@@ -12,7 +12,7 @@
    "events": 14,
    "errors": []
   },
-  "fip_age_hours": 4.6,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -152,7 +152,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-03",
-     "local_time": "12/6/2026 10:43:52 PM"
+     "local_time": "12/6/2026 11:04:55 PM"
     }
    ],
    "por_draws": [
