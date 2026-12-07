@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T07:05:45+00:00",
- "fip_generated_at": "2026-12-07T07:05:24+00:00",
+ "generated_at": "2026-12-07T12:05:51+00:00",
+ "fip_generated_at": "2026-12-07T12:05:24+00:00",
  "target": "POR",
  "stats": {
   "requests": 3,
@@ -353,24 +353,6 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE SIRACUSA",
-   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
-   "slug": "fip-bronze-siracusa",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Siracusa - Italy",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
    "name": "FIP BRONZE MADEIRA",
    "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
    "slug": "fip-bronze-madeira-2027",
@@ -413,6 +395,24 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
    "location": "Dubai - United Arab Emirates",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE SIRACUSA",
+   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
+   "slug": "fip-bronze-siracusa",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Siracusa - Italy",
    "start": "2027-02-01",
    "end": "2027-02-07",
    "status": "registration_not_open",
