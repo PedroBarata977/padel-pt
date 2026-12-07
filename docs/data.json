@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T03:13:55+00:00",
- "fip_generated_at": "2026-12-06T22:05:24+00:00",
+ "generated_at": "2026-12-07T07:05:45+00:00",
+ "fip_generated_at": "2026-12-07T07:05:24+00:00",
  "target": "POR",
  "stats": {
-  "requests": 7,
+  "requests": 3,
   "blocked_403": 0,
   "events": 14,
   "fip": {
@@ -12,7 +12,7 @@
    "events": 14,
    "errors": []
   },
-  "fip_age_hours": 5.1,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -25,7 +25,7 @@
    "location": "Tarragona - Spain",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "status": "live",
+   "status": "finished",
    "por_entries": [
     {
      "section": "waiting",
@@ -92,69 +92,7 @@
      "draw_status": "out"
     }
    ],
-   "por_matches": [
-    {
-     "match_id": "WD011",
-     "court": "Central Court",
-     "slot": "Not before 3:00 PM",
-     "gender": "Women",
-     "round": "Round of 16",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "C. Santos",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "T. Navarro lopez-Barajas",
-         "nat": "ESP",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "4",
-        "1",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "C. Escacena Montero",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "A. Osoro Ulrich",
-         "nat": "ARG",
-         "tag": "4"
-        }
-       ],
-       "seed": "4",
-       "sets": [
-        "6",
-        "6",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "00:55",
-     "winner": 1,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 1,
-     "date": "2026-12-03",
-     "local_time": "12/7/2026 4:13:53 AM"
-    }
-   ],
+   "por_matches": [],
    "por_draws": [
     {
      "players": [
@@ -226,8 +164,7 @@
    "ms_draws": {
     "MD": 16,
     "WD": 16
-   },
-   "matchscorer_id": "FIP-2026-4904"
+   }
   },
   {
    "name": "PREMIER PADEL FINALS",
@@ -326,12 +263,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
@@ -344,12 +281,12 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_not_open",
@@ -416,6 +353,24 @@
    "warnings": []
   },
   {
+   "name": "FIP BRONZE SIRACUSA",
+   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
+   "slug": "fip-bronze-siracusa",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Siracusa - Italy",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
    "name": "FIP BRONZE MADEIRA",
    "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
    "slug": "fip-bronze-madeira-2027",
@@ -458,24 +413,6 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
    "location": "Dubai - United Arab Emirates",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE SIRACUSA",
-   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
-   "slug": "fip-bronze-siracusa",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Siracusa - Italy",
    "start": "2027-02-01",
    "end": "2027-02-07",
    "status": "registration_not_open",
