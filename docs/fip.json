@@ -1,154 +1,12 @@
 {
- "generated_at": "2026-12-07T22:05:25+00:00",
+ "generated_at": "2026-12-08T07:05:16+00:00",
  "stats": {
-  "requests": 20,
+  "requests": 13,
   "blocked_403": 0,
-  "events": 14,
+  "events": 13,
   "errors": []
  },
  "events": [
-  {
-   "name": "CUPRA FIP FINALS",
-   "url": "https://www.padelfip.com/events/cupra-fip-finals/",
-   "slug": "cupra-fip-finals",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Finals",
-   "location": "Tarragona - Spain",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "status": "finished",
-   "por_entries": [
-    {
-     "section": "waiting",
-     "pos": 8,
-     "mark": "",
-     "players": [
-      {
-       "name": "Miguel Deus",
-       "nat": "POR",
-       "points": 439
-      },
-      {
-       "name": "Nuno Deus",
-       "nat": "POR",
-       "points": 558
-      }
-     ],
-     "pr": false,
-     "team_points": null,
-     "gender": "M"
-    },
-    {
-     "section": "main",
-     "pos": 12,
-     "mark": "",
-     "players": [
-      {
-       "name": "Clarinha Santos",
-       "nat": "POR",
-       "points": 555
-      },
-      {
-       "name": "Teresa Navarro lopez-Barajas",
-       "nat": "ESP",
-       "points": 1145
-      }
-     ],
-     "pr": false,
-     "team_points": null,
-     "gender": "W"
-    },
-    {
-     "section": "waiting",
-     "pos": 6,
-     "mark": "",
-     "players": [
-      {
-       "name": "Lucia Dionisio Laureano",
-       "nat": "ESP",
-       "points": 303
-      },
-      {
-       "name": "Mafalda Marques Fernandes",
-       "nat": "POR",
-       "points": 336
-      }
-     ],
-     "pr": false,
-     "team_points": null,
-     "gender": "W"
-    }
-   ],
-   "por_matches": [],
-   "por_draws": [
-    {
-     "players": [
-      {
-       "name": "Clarinha Santos",
-       "nat": "POR"
-      },
-      {
-       "name": "Teresa Navarro lopez-Barajas",
-       "nat": "Spain"
-      }
-     ],
-     "seed": "",
-     "matches": [
-      {
-       "round": "Oitavos",
-       "opponent": [
-        {
-         "name": "Claudia Escacena Montero",
-         "nat": "Spain"
-        },
-        {
-         "name": "Aranzazu Osoro Ulrich",
-         "nat": "Argentina"
-        }
-       ],
-       "opponent_seed": "4",
-       "sets": [
-        "4",
-        "1"
-       ],
-       "opponent_sets": [
-        "6",
-        "6"
-       ],
-       "won": false,
-       "lost": true
-      }
-     ],
-     "status": "eliminado",
-     "draw": "WD",
-     "draw_label": "Feminino · Quadro principal"
-    }
-   ],
-   "entry_lists": {
-    "M": {
-     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/09/Entry-list-Cupra-Fip-Finals-2026-M-v2.pdf",
-     "updated": "30/11/2026 h 02:35 pm",
-     "n_teams": 29
-    },
-    "W": {
-     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/09/Entry-list-Cupra-Fip-Finals-2026-W-v3.pdf",
-     "updated": "30/11/2026 h 02:35 pm",
-     "n_teams": 23
-    }
-   },
-   "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-MD-v8.pdf",
-    "WD": "https://www.padelfip.com/wp-content/uploads/2026/09/CUPRA-FIP-FINALS_-DRAW-WD-v7.pdf"
-   },
-   "oop": {
-    "year": "2026",
-    "id": "4904",
-    "day": 4,
-    "totalday": 4
-   },
-   "warnings": [],
-   "registration_text": "Registration Closed"
-  },
   {
    "name": "PREMIER PADEL FINALS",
    "url": "https://www.padelfip.com/events/premier-padel-finals-2026/",
@@ -194,12 +52,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE MELBOURNE PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
-   "slug": "fip-bronze-melbourne-2027",
+   "name": "FIP BRONZE ANTALYA",
+   "url": "https://www.padelfip.com/events/fip-bronze-antalya-2027/",
+   "slug": "fip-bronze-antalya-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Melbourne - Australia",
+   "location": "Antalya - Turkey",
    "start": "2027-01-11",
    "end": "2027-01-17",
    "status": "registration_open",
@@ -220,12 +78,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE ANTALYA",
-   "url": "https://www.padelfip.com/events/fip-bronze-antalya-2027/",
-   "slug": "fip-bronze-antalya-2027",
+   "name": "FIP BRONZE MELBOURNE PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
+   "slug": "fip-bronze-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Antalya - Turkey",
+   "location": "Melbourne - Australia",
    "start": "2027-01-11",
    "end": "2027-01-17",
    "status": "registration_open",
