@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T07:05:35+00:00",
- "fip_generated_at": "2026-12-08T07:05:16+00:00",
+ "generated_at": "2026-12-08T12:05:38+00:00",
+ "fip_generated_at": "2026-12-08T12:05:16+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
@@ -61,12 +61,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE ANTALYA",
-   "url": "https://www.padelfip.com/events/fip-bronze-antalya-2027/",
-   "slug": "fip-bronze-antalya-2027",
+   "name": "FIP BRONZE MELBOURNE PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
+   "slug": "fip-bronze-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Antalya - Turkey",
+   "location": "Melbourne - Australia",
    "start": "2027-01-11",
    "end": "2027-01-17",
    "status": "registration_open",
@@ -87,12 +87,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE MELBOURNE PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-bronze-melbourne-2027/",
-   "slug": "fip-bronze-melbourne-2027",
+   "name": "FIP BRONZE ANTALYA",
+   "url": "https://www.padelfip.com/events/fip-bronze-antalya-2027/",
+   "slug": "fip-bronze-antalya-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Melbourne - Australia",
+   "location": "Antalya - Turkey",
    "start": "2027-01-11",
    "end": "2027-01-17",
    "status": "registration_open",
