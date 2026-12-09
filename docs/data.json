@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-09T02:25:42+00:00",
- "fip_generated_at": "2026-12-08T22:05:17+00:00",
+ "generated_at": "2026-12-09T12:05:55+00:00",
+ "fip_generated_at": "2026-12-09T12:05:31+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
   "blocked_403": 0,
   "events": 13,
   "fip": {
-   "requests": 13,
+   "requests": 19,
    "blocked_403": 0,
    "events": 13,
    "errors": []
   },
-  "fip_age_hours": 4.3,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -121,14 +121,22 @@
    "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP SILVER CAEN",
@@ -139,14 +147,22 @@
    "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
