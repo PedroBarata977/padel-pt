@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:05:31+00:00",
+ "generated_at": "2026-12-09T17:05:28+00:00",
  "stats": {
   "requests": 19,
   "blocked_403": 0,
@@ -192,9 +192,9 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER NOLA",
-   "url": "https://www.padelfip.com/events/fip-silver-nola-2027/",
-   "slug": "fip-silver-nola-2027",
+   "name": "FIP SILVER PALAPADEL NOLA",
+   "url": "https://www.padelfip.com/events/fip-silver-palapadel-nola-2027/",
+   "slug": "fip-silver-palapadel-nola-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
    "location": "Nola - Italy",
