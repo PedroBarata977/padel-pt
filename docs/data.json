@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T17:06:00+00:00",
- "fip_generated_at": "2026-12-10T17:05:30+00:00",
+ "generated_at": "2026-12-10T22:05:56+00:00",
+ "fip_generated_at": "2026-12-10T22:05:33+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
@@ -77,7 +77,7 @@
         null,
         null
        ],
-       "points": "30",
+       "points": null,
        "serving": false
       },
       {
@@ -95,22 +95,22 @@
        ],
        "seed": "4",
        "sets": [
-        "1",
+        "3",
         null,
         null
        ],
-       "points": "30",
-       "serving": true
+       "points": null,
+       "serving": false
       }
      ],
-     "status": "live",
-     "duration": "00:14",
-     "winner": null,
+     "status": "completed",
+     "duration": "00:35",
+     "winner": 1,
      "tbd": false,
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-10",
-     "local_time": "12/10/2026 6:05:31 PM"
+     "local_time": "12/10/2026 11:05:38 PM"
     }
    ],
    "por_draws": [
@@ -140,6 +140,28 @@
         }
        ],
        "opponent_seed": "4",
+       "sets": [
+        "2"
+       ],
+       "opponent_sets": [
+        "3"
+       ],
+       "won": true,
+       "lost": false
+      },
+      {
+       "round": "Meias",
+       "opponent": [
+        {
+         "name": "Paula Josemaria Martin",
+         "nat": "Spain"
+        },
+        {
+         "name": "Beatriz Gonzalez Fernandez",
+         "nat": "Spain"
+        }
+       ],
+       "opponent_seed": "1",
        "sets": [],
        "opponent_sets": [],
        "won": false,
@@ -164,8 +186,8 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-MD.pdf",
-    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-WD.pdf"
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-MD-1.pdf",
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-WD-1.pdf"
    },
    "oop": {
     "year": "2026",
@@ -340,6 +362,24 @@
    "warnings": []
   },
   {
+   "name": "FIP BRONZE SIRACUSA",
+   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
+   "slug": "fip-bronze-siracusa",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Siracusa - Italy",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
    "name": "FIP BRONZE MADEIRA",
    "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
    "slug": "fip-bronze-madeira-2027",
@@ -394,14 +434,32 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE SIRACUSA",
-   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
-   "slug": "fip-bronze-siracusa",
+   "name": "FIP BRONZE ANTALYA II",
+   "url": "https://www.padelfip.com/events/fip-bronze-antalya-ii-2027/",
+   "slug": "fip-bronze-antalya-ii-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Siracusa - Italy",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
+   "location": "Antalya - Turkey",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP SILVER SAO JOAO DA MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
+   "slug": "fip-silver-sao-joao-da-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Sao joao da madeira - Portugal",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -436,42 +494,6 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "BogotÁ - Colombia",
-   "start": "2027-02-08",
-   "end": "2027-02-14",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE ANTALYA II",
-   "url": "https://www.padelfip.com/events/fip-bronze-antalya-ii-2027/",
-   "slug": "fip-bronze-antalya-ii-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Antalya - Turkey",
-   "start": "2027-02-08",
-   "end": "2027-02-14",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP SILVER SAO JOAO DA MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
-   "slug": "fip-silver-sao-joao-da-madeira-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Sao joao da madeira - Portugal",
    "start": "2027-02-08",
    "end": "2027-02-14",
    "status": "registration_not_open",
