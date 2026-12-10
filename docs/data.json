@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-10T06:42:39+00:00",
- "fip_generated_at": "2026-12-09T22:05:23+00:00",
+ "generated_at": "2026-12-10T07:06:02+00:00",
+ "fip_generated_at": "2026-12-10T07:05:36+00:00",
  "target": "POR",
  "stats": {
-  "requests": 0,
+  "requests": 7,
   "blocked_403": 0,
-  "events": 13,
+  "events": 17,
   "fip": {
-   "requests": 19,
+   "requests": 28,
    "blocked_403": 0,
-   "events": 13,
+   "events": 17,
    "errors": []
   },
-  "fip_age_hours": 8.6,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -25,14 +25,161 @@
    "location": "Barcelona - Spain",
    "start": "2026-12-10",
    "end": "2026-12-13",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
+   "status": "live",
+   "por_entries": [
+    {
+     "section": "main",
+     "pos": 5,
+     "mark": "",
+     "players": [
+      {
+       "name": "Sofia Araujo",
+       "nat": "POR",
+       "points": 4725
+      },
+      {
+       "name": "Marta Ortega Gallego",
+       "nat": "ESP",
+       "points": null
+      }
+     ],
+     "pr": false,
+     "team_points": null,
+     "gender": "W",
+     "draw_status": "in_draw",
+     "draw_type": "WD"
+    }
+   ],
+   "por_matches": [
+    {
+     "match_id": "WD005",
+     "court": "CENTER COURT",
+     "slot": "Not before 5:00 PM",
+     "gender": "Women",
+     "round": "Quarterfinals",
+     "teams": [
+      {
+       "players": [
+        {
+         "name": "S. Araujo",
+         "nat": "POR",
+         "tag": ""
+        },
+        {
+         "name": "M. Ortega Gallego",
+         "nat": "ESP",
+         "tag": ""
+        }
+       ],
+       "seed": "",
+       "sets": [
+        null,
+        null,
+        null
+       ],
+       "points": null,
+       "serving": false
+      },
+      {
+       "players": [
+        {
+         "name": "G. Triay Pons",
+         "nat": "ESP",
+         "tag": ""
+        },
+        {
+         "name": "A. Salazar Bengoechea",
+         "nat": "ESP",
+         "tag": "4"
+        }
+       ],
+       "seed": "4",
+       "sets": [
+        null,
+        null,
+        null
+       ],
+       "points": null,
+       "serving": false
+      }
+     ],
+     "status": "scheduled",
+     "duration": null,
+     "winner": null,
+     "tbd": false,
+     "tbd_text": null,
+     "day": 1,
+     "date": "2026-12-10",
+     "local_time": "12/10/2026 8:05:45 AM"
+    }
+   ],
+   "por_draws": [
+    {
+     "players": [
+      {
+       "name": "Sofia Araujo",
+       "nat": "POR"
+      },
+      {
+       "name": "Marta Ortega Gallego",
+       "nat": "Spain"
+      }
+     ],
+     "seed": "",
+     "matches": [
+      {
+       "round": "Quartos",
+       "opponent": [
+        {
+         "name": "Gemma Triay Pons",
+         "nat": "Spain"
+        },
+        {
+         "name": "Alejandra Salazar Bengoechea",
+         "nat": "Spain"
+        }
+       ],
+       "opponent_seed": "4",
+       "sets": [],
+       "opponent_sets": [],
+       "won": false,
+       "lost": false
+      }
+     ],
+     "status": "em prova",
+     "draw": "WD",
+     "draw_label": "Feminino · Quadro principal"
+    }
+   ],
+   "entry_lists": {
+    "M": {
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2025/12/Entry-list-FINALS-M.pdf",
+     "updated": "02/12/2026 h 1:00 p. m.",
+     "n_teams": 8
+    },
+    "W": {
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2025/12/Entry-list-FINALS-W-1.pdf",
+     "updated": "02/12/2026 h 1:00 p. m.",
+     "n_teams": 8
+    }
+   },
+   "draw_pdfs": {
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-MD.pdf",
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-WD.pdf"
+   },
+   "oop": {
+    "year": "2026",
+    "id": "5101",
+    "day": 1,
+    "totalday": 4
+   },
+   "warnings": [],
+   "registration_text": "Registration Still Closed",
+   "ms_draws": {
+    "MD": 8,
+    "WD": 8
+   },
+   "matchscorer_id": "FIP-2026-5101"
   },
   {
    "name": "FIP GOLD PUNTA DEL ESTE",
@@ -113,12 +260,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
@@ -139,12 +286,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
@@ -219,6 +366,42 @@
    "warnings": []
   },
   {
+   "name": "FIP BRONZE MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
+   "slug": "fip-bronze-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Madeira - Portugal",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE SIRACUSA",
+   "url": "https://www.padelfip.com/events/fip-bronze-siracusa-2027/",
+   "slug": "fip-bronze-siracusa-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Siracusa - Italy",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
    "name": "FIP SILVER DUBAI",
    "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
    "slug": "fip-silver-dubai-2027",
@@ -255,14 +438,14 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
-   "slug": "fip-bronze-madeira-2027",
+   "name": "FIP SILVER ESPOO",
+   "url": "https://www.padelfip.com/events/fip-silver-espoo-2027/",
+   "slug": "fip-silver-espoo-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Madeira - Portugal",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
+   "category": "Silver",
+   "location": "Espoo - Finland",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -273,14 +456,50 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE SIRACUSA",
-   "url": "https://www.padelfip.com/events/fip-bronze-siracusa-2027/",
-   "slug": "fip-bronze-siracusa-2027",
+   "name": "FIP BRONZE BOGOTÁ",
+   "url": "https://www.padelfip.com/events/fip-bronze-bogota-2027/",
+   "slug": "fip-bronze-bogota-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Siracusa - Italy",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
+   "location": "BogotÁ - Colombia",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE ANTALYA II",
+   "url": "https://www.padelfip.com/events/fip-bronze-antalya-ii-2027/",
+   "slug": "fip-bronze-antalya-ii-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Antalya - Turkey",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP SILVER SAO JOAO DA MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
+   "slug": "fip-silver-sao-joao-da-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Sao joao da madeira - Portugal",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
