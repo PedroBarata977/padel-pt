@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-10T07:06:02+00:00",
- "fip_generated_at": "2026-12-10T07:05:36+00:00",
+ "generated_at": "2026-12-10T12:06:04+00:00",
+ "fip_generated_at": "2026-12-10T12:05:32+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
   "blocked_403": 0,
-  "events": 17,
+  "events": 16,
   "fip": {
-   "requests": 28,
+   "requests": 23,
    "blocked_403": 0,
-   "events": 17,
+   "events": 16,
    "errors": []
   },
   "fip_age_hours": 0.0,
@@ -110,7 +110,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-10",
-     "local_time": "12/10/2026 8:05:45 AM"
+     "local_time": "12/10/2026 1:05:09 PM"
     }
    ],
    "por_draws": [
@@ -234,14 +234,14 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE ANTALYA",
-   "url": "https://www.padelfip.com/events/fip-bronze-antalya-2027/",
-   "slug": "fip-bronze-antalya-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Antalya - Turkey",
-   "start": "2027-01-11",
-   "end": "2027-01-17",
+   "category": "Silver",
+   "location": "Caen - France",
+   "start": "2027-01-18",
+   "end": "2027-01-24",
    "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
@@ -266,32 +266,6 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
    "location": "Melbourne - Australia",
-   "start": "2027-01-18",
-   "end": "2027-01-24",
-   "status": "registration_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {
-    "M": {
-     "pdf": null
-    },
-    "W": {
-     "pdf": null
-    }
-   },
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": [],
-   "registration_text": "Registration Deadline:"
-  },
-  {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
