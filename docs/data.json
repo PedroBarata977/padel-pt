@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T12:06:04+00:00",
- "fip_generated_at": "2026-12-10T12:05:32+00:00",
+ "generated_at": "2026-12-10T17:06:00+00:00",
+ "fip_generated_at": "2026-12-10T17:05:30+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
@@ -73,11 +73,11 @@
        ],
        "seed": "",
        "sets": [
-        null,
+        "2",
         null,
         null
        ],
-       "points": null,
+       "points": "30",
        "serving": false
       },
       {
@@ -95,22 +95,22 @@
        ],
        "seed": "4",
        "sets": [
-        null,
+        "1",
         null,
         null
        ],
-       "points": null,
-       "serving": false
+       "points": "30",
+       "serving": true
       }
      ],
-     "status": "scheduled",
-     "duration": null,
+     "status": "live",
+     "duration": "00:14",
      "winner": null,
      "tbd": false,
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-10",
-     "local_time": "12/10/2026 1:05:09 PM"
+     "local_time": "12/10/2026 6:05:31 PM"
     }
    ],
    "por_draws": [
