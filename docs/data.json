@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:06:11+00:00",
+ "generated_at": "2026-12-11T14:40:13+00:00",
  "fip_generated_at": "2026-12-11T12:05:33+00:00",
  "target": "POR",
  "stats": {
@@ -12,7 +12,7 @@
    "events": 16,
    "errors": []
   },
-  "fip_age_hours": 0.0,
+  "fip_age_hours": 2.6,
   "errors": []
  },
  "events": [
@@ -110,7 +110,68 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-10",
-     "local_time": "12/11/2026 1:05:48 PM"
+     "local_time": "12/11/2026 3:39:25 PM"
+    },
+    {
+     "match_id": "WD002",
+     "court": "CENTER COURT",
+     "slot": "Starting at 11:00 AM",
+     "gender": "Women",
+     "round": "SemiFinals",
+     "teams": [
+      {
+       "players": [
+        {
+         "name": "P. Josemaria Martin",
+         "nat": "ESP",
+         "tag": ""
+        },
+        {
+         "name": "B. Gonzalez Fernandez",
+         "nat": "ESP",
+         "tag": "1"
+        }
+       ],
+       "seed": "1",
+       "sets": [
+        null,
+        null,
+        null
+       ],
+       "points": null,
+       "serving": false
+      },
+      {
+       "players": [
+        {
+         "name": "S. Araujo",
+         "nat": "POR",
+         "tag": ""
+        },
+        {
+         "name": "M. Ortega Gallego",
+         "nat": "ESP",
+         "tag": ""
+        }
+       ],
+       "seed": "",
+       "sets": [
+        null,
+        null,
+        null
+       ],
+       "points": null,
+       "serving": false
+      }
+     ],
+     "status": "scheduled",
+     "duration": null,
+     "winner": null,
+     "tbd": false,
+     "tbd_text": null,
+     "day": 3,
+     "date": "2026-12-12",
+     "local_time": "12/11/2026 3:40:04 PM"
     }
    ],
    "por_draws": [
