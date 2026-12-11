@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T17:06:14+00:00",
- "fip_generated_at": "2026-12-11T17:05:34+00:00",
+ "generated_at": "2026-12-11T22:05:58+00:00",
+ "fip_generated_at": "2026-12-11T22:05:29+00:00",
  "target": "POR",
  "stats": {
   "requests": 7,
@@ -110,7 +110,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-10",
-     "local_time": "12/11/2026 6:05:40 PM"
+     "local_time": "12/11/2026 11:05:40 PM"
     },
     {
      "match_id": "WD002",
@@ -171,7 +171,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-12-12",
-     "local_time": "12/11/2026 6:05:42 PM"
+     "local_time": "12/11/2026 11:05:41 PM"
     }
    ],
    "por_draws": [
@@ -247,8 +247,8 @@
     }
    },
    "draw_pdfs": {
-    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-MD-1.pdf",
-    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-WD-1.pdf"
+    "MD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-MD-2.pdf",
+    "WD": "https://www.padelfip.com/wp-content/uploads/2025/12/PREMIER-PADEL-FINALS_-DRAW-WD-2.pdf"
    },
    "oop": {
     "year": "2026",
@@ -317,12 +317,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
@@ -343,12 +343,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
@@ -423,42 +423,6 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
-   "slug": "fip-bronze-madeira-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Madeira - Portugal",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE SIRACUSA",
-   "url": "https://www.padelfip.com/events/fip-bronze-siracusa-2027/",
-   "slug": "fip-bronze-siracusa-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Siracusa - Italy",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
    "name": "FIP SILVER DUBAI",
    "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
    "slug": "fip-silver-dubai-2027",
@@ -480,6 +444,42 @@
    "name": "FIP BRONZE SIRACUSA",
    "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
    "slug": "fip-bronze-siracusa",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Siracusa - Italy",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
+   "slug": "fip-bronze-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Madeira - Portugal",
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE SIRACUSA",
+   "url": "https://www.padelfip.com/events/fip-bronze-siracusa-2027/",
+   "slug": "fip-bronze-siracusa-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "Siracusa - Italy",
