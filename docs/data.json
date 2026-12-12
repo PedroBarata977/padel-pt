@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:33:38+00:00",
+ "generated_at": "2026-12-12T23:56:04+00:00",
  "fip_generated_at": "2026-12-12T07:05:30+00:00",
  "target": "POR",
  "stats": {
@@ -12,7 +12,7 @@
    "events": 16,
    "errors": []
   },
-  "fip_age_hours": 0.5,
+  "fip_age_hours": 16.8,
   "errors": []
  },
  "events": [
@@ -110,7 +110,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-10",
-     "local_time": "12/12/2026 8:32:58 AM"
+     "local_time": "12/13/2026 12:56:01 AM"
     },
     {
      "match_id": "WD002",
@@ -134,13 +134,52 @@
        ],
        "seed": "1",
        "sets": [
-        null,
-        null,
+        "7",
+        "6",
         null
        ],
        "points": null,
        "serving": false
       },
+      {
+       "players": [
+        {
+         "name": "S. Araujo",
+         "nat": "POR",
+         "tag": ""
+        },
+        {
+         "name": "M. Ortega Gallego",
+         "nat": "ESP",
+         "tag": ""
+        }
+       ],
+       "seed": "",
+       "sets": [
+        "5",
+        "1",
+        null
+       ],
+       "points": null,
+       "serving": false
+      }
+     ],
+     "status": "completed",
+     "duration": "01:38",
+     "winner": 0,
+     "tbd": false,
+     "tbd_text": null,
+     "day": 3,
+     "date": "2026-12-12",
+     "local_time": "12/13/2026 12:55:59 AM"
+    },
+    {
+     "match_id": "WD000",
+     "court": "CENTER COURT",
+     "slot": "Starting at 11:00 AM",
+     "gender": "Women",
+     "round": "Final 3rd place",
+     "teams": [
       {
        "players": [
         {
@@ -162,6 +201,28 @@
        ],
        "points": null,
        "serving": false
+      },
+      {
+       "players": [
+        {
+         "name": "T. Icardo Alcorisa",
+         "nat": "ESP",
+         "tag": ""
+        },
+        {
+         "name": "C. Jensen",
+         "nat": "ARG",
+         "tag": ""
+        }
+       ],
+       "seed": "",
+       "sets": [
+        null,
+        null,
+        null
+       ],
+       "points": null,
+       "serving": false
       }
      ],
      "status": "scheduled",
@@ -169,9 +230,9 @@
      "winner": null,
      "tbd": false,
      "tbd_text": null,
-     "day": 3,
-     "date": "2026-12-12",
-     "local_time": "12/12/2026 8:32:55 AM"
+     "day": 4,
+     "date": "2026-12-13",
+     "local_time": "12/13/2026 12:56:00 AM"
     }
    ],
    "por_draws": [
