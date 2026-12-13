@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:56:04+00:00",
+ "generated_at": "2026-12-13T12:58:11+00:00",
  "fip_generated_at": "2026-12-12T07:05:30+00:00",
  "target": "POR",
  "stats": {
@@ -12,7 +12,7 @@
    "events": 16,
    "errors": []
   },
-  "fip_age_hours": 16.8,
+  "fip_age_hours": 29.9,
   "errors": []
  },
  "events": [
@@ -110,7 +110,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-10",
-     "local_time": "12/13/2026 12:56:01 AM"
+     "local_time": "12/13/2026 1:57:53 PM"
     },
     {
      "match_id": "WD002",
@@ -171,7 +171,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-12-12",
-     "local_time": "12/13/2026 12:55:59 AM"
+     "local_time": "12/13/2026 1:58:02 PM"
     },
     {
      "match_id": "WD000",
@@ -195,8 +195,8 @@
        ],
        "seed": "",
        "sets": [
-        null,
-        null,
+        "3",
+        "1",
         null
        ],
        "points": null,
@@ -217,22 +217,22 @@
        ],
        "seed": "",
        "sets": [
-        null,
-        null,
+        "6",
+        "6",
         null
        ],
        "points": null,
        "serving": false
       }
      ],
-     "status": "scheduled",
-     "duration": null,
-     "winner": null,
+     "status": "completed",
+     "duration": "01:31",
+     "winner": 1,
      "tbd": false,
      "tbd_text": null,
      "day": 4,
      "date": "2026-12-13",
-     "local_time": "12/13/2026 12:56:00 AM"
+     "local_time": "12/13/2026 1:58:02 PM"
     }
    ],
    "por_draws": [
