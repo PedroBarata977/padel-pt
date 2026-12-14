@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14T04:19:23+00:00",
- "fip_generated_at": "2026-12-13T22:05:30+00:00",
+ "generated_at": "2026-12-14T07:05:53+00:00",
+ "fip_generated_at": "2026-12-14T07:05:29+00:00",
  "target": "POR",
  "stats": {
-  "requests": 7,
+  "requests": 3,
   "blocked_403": 0,
   "events": 16,
   "fip": {
@@ -12,7 +12,7 @@
    "events": 16,
    "errors": []
   },
-  "fip_age_hours": 6.2,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -25,7 +25,7 @@
    "location": "Barcelona - Spain",
    "start": "2026-12-10",
    "end": "2026-12-13",
-   "status": "live",
+   "status": "finished",
    "por_entries": [
     {
      "section": "main",
@@ -50,191 +50,7 @@
      "draw_type": "WD"
     }
    ],
-   "por_matches": [
-    {
-     "match_id": "WD005",
-     "court": "CENTER COURT",
-     "slot": "Not before 5:00 PM",
-     "gender": "Women",
-     "round": "Quarterfinals",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "S. Araujo",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "M. Ortega Gallego",
-         "nat": "ESP",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "2",
-        null,
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "G. Triay Pons",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "A. Salazar Bengoechea",
-         "nat": "ESP",
-         "tag": "4"
-        }
-       ],
-       "seed": "4",
-       "sets": [
-        "3",
-        null,
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "00:35",
-     "winner": 1,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 1,
-     "date": "2026-12-10",
-     "local_time": "12/14/2026 5:19:21 AM"
-    },
-    {
-     "match_id": "WD002",
-     "court": "CENTER COURT",
-     "slot": "Starting at 11:00 AM",
-     "gender": "Women",
-     "round": "SemiFinals",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "P. Josemaria Martin",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "B. Gonzalez Fernandez",
-         "nat": "ESP",
-         "tag": "1"
-        }
-       ],
-       "seed": "1",
-       "sets": [
-        "7",
-        "6",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "S. Araujo",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "M. Ortega Gallego",
-         "nat": "ESP",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "5",
-        "1",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:38",
-     "winner": 0,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 3,
-     "date": "2026-12-12",
-     "local_time": "12/14/2026 5:19:19 AM"
-    },
-    {
-     "match_id": "WD000",
-     "court": "CENTER COURT",
-     "slot": "Starting at 11:00 AM",
-     "gender": "Women",
-     "round": "Final 3rd place",
-     "teams": [
-      {
-       "players": [
-        {
-         "name": "S. Araujo",
-         "nat": "POR",
-         "tag": ""
-        },
-        {
-         "name": "M. Ortega Gallego",
-         "nat": "ESP",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "3",
-        "1",
-        null
-       ],
-       "points": null,
-       "serving": false
-      },
-      {
-       "players": [
-        {
-         "name": "T. Icardo Alcorisa",
-         "nat": "ESP",
-         "tag": ""
-        },
-        {
-         "name": "C. Jensen",
-         "nat": "ARG",
-         "tag": ""
-        }
-       ],
-       "seed": "",
-       "sets": [
-        "6",
-        "6",
-        null
-       ],
-       "points": null,
-       "serving": false
-      }
-     ],
-     "status": "completed",
-     "duration": "01:31",
-     "winner": 1,
-     "tbd": false,
-     "tbd_text": null,
-     "day": 4,
-     "date": "2026-12-13",
-     "local_time": "12/14/2026 5:18:57 AM"
-    }
-   ],
+   "por_matches": [],
    "por_draws": [
     {
      "players": [
@@ -328,8 +144,7 @@
    "ms_draws": {
     "MD": 8,
     "WD": 8
-   },
-   "matchscorer_id": "FIP-2026-5101"
+   }
   },
   {
    "name": "FIP GOLD PUNTA DEL ESTE",
@@ -384,12 +199,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
@@ -410,12 +225,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
