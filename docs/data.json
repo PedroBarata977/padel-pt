@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:05:55+00:00",
+ "generated_at": "2026-12-14T04:19:23+00:00",
  "fip_generated_at": "2026-12-13T22:05:30+00:00",
  "target": "POR",
  "stats": {
@@ -12,7 +12,7 @@
    "events": 16,
    "errors": []
   },
-  "fip_age_hours": 0.0,
+  "fip_age_hours": 6.2,
   "errors": []
  },
  "events": [
@@ -110,7 +110,7 @@
      "tbd_text": null,
      "day": 1,
      "date": "2026-12-10",
-     "local_time": "12/13/2026 11:05:53 PM"
+     "local_time": "12/14/2026 5:19:21 AM"
     },
     {
      "match_id": "WD002",
@@ -171,7 +171,7 @@
      "tbd_text": null,
      "day": 3,
      "date": "2026-12-12",
-     "local_time": "12/13/2026 11:05:36 PM"
+     "local_time": "12/14/2026 5:19:19 AM"
     },
     {
      "match_id": "WD000",
@@ -232,7 +232,7 @@
      "tbd_text": null,
      "day": 4,
      "date": "2026-12-13",
-     "local_time": "12/13/2026 11:05:37 PM"
+     "local_time": "12/14/2026 5:18:57 AM"
     }
    ],
    "por_draws": [
