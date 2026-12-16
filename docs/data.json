@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T18:47:59+00:00",
- "fip_generated_at": "2026-12-16T17:05:31+00:00",
+ "generated_at": "2026-12-16T22:06:17+00:00",
+ "fip_generated_at": "2026-12-16T22:05:28+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
@@ -12,7 +12,7 @@
    "events": 14,
    "errors": []
   },
-  "fip_age_hours": 1.7,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -69,12 +69,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
@@ -95,12 +95,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
    "end": "2027-01-24",
    "status": "registration_open",
