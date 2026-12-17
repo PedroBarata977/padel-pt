@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T17:05:29+00:00",
+ "generated_at": "2026-12-17T22:05:28+00:00",
  "stats": {
   "requests": 25,
   "blocked_403": 0,
-  "events": 17,
+  "events": 16,
   "errors": []
  },
  "events": [
@@ -60,32 +60,6 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
-   "slug": "fip-silver-melbourne-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Melbourne - Australia",
-   "start": "2027-01-18",
-   "end": "2027-01-24",
-   "status": "registration_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {
-    "M": {
-     "pdf": null
-    },
-    "W": {
-     "pdf": null
-    }
-   },
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": [],
-   "registration_text": "Registration Deadline:"
-  },
-  {
    "name": "FIP SILVER CAEN",
    "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
    "slug": "fip-silver-caen-2027",
@@ -112,14 +86,14 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
-   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
-   "slug": "fip-bronze-comunidad-valenciana-i-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-melbourne-2027/",
+   "slug": "fip-silver-melbourne-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Valencia - Spain",
-   "start": "2027-01-25",
-   "end": "2027-01-31",
+   "category": "Silver",
+   "location": "Melbourne - Australia",
+   "start": "2027-01-18",
+   "end": "2027-01-24",
    "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
@@ -190,22 +164,30 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE SIRACUSA",
-   "url": "https://www.padelfip.com/events/fip-bronze-siracusa-2027/",
-   "slug": "fip-bronze-siracusa-2027",
+   "name": "FIP BRONZE COMUNIDAD VALENCIANA I",
+   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-i-2027/",
+   "slug": "fip-bronze-comunidad-valenciana-i-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Siracusa - Italy",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
-   "status": "registration_not_open",
+   "location": "Valencia - Spain",
+   "start": "2027-01-25",
+   "end": "2027-01-31",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP SILVER DUBAI",
