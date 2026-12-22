@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T03:12:21+00:00",
- "fip_generated_at": "2026-12-21T22:05:35+00:00",
+ "generated_at": "2026-12-22T07:05:58+00:00",
+ "fip_generated_at": "2026-12-22T07:05:37+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
@@ -12,7 +12,7 @@
    "events": 16,
    "errors": []
   },
-  "fip_age_hours": 5.1,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -251,24 +251,6 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER SAO JOAO DA MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
-   "slug": "fip-silver-sao-joao-da-madeira-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Sao joao da madeira - Portugal",
-   "start": "2027-02-08",
-   "end": "2027-02-14",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
    "name": "FIP SILVER ESPOO",
    "url": "https://www.padelfip.com/events/fip-silver-espoo-2027/",
    "slug": "fip-silver-espoo-2027",
@@ -323,6 +305,42 @@
    "warnings": []
   },
   {
+   "name": "FIP SILVER SAO JOAO DA MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
+   "slug": "fip-silver-sao-joao-da-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Sao joao da madeira - Portugal",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
+   "slug": "fip-bronze-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Madeira - Portugal",
+   "start": "2027-02-15",
+   "end": "2027-02-21",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
    "name": "FIP BRONZE INDONESIA I",
    "url": "https://www.padelfip.com/events/fip-bronze-indonesia-i-2027/",
    "slug": "fip-bronze-indonesia-i-2027",
@@ -347,24 +365,6 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
    "location": "Abidjan - Ivory Coast",
-   "start": "2027-02-15",
-   "end": "2027-02-21",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
-   "slug": "fip-bronze-madeira-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Madeira - Portugal",
    "start": "2027-02-15",
    "end": "2027-02-21",
    "status": "registration_not_open",
