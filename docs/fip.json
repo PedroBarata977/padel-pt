@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T17:05:47+00:00",
+ "generated_at": "2026-12-28T22:05:54+00:00",
  "stats": {
-  "requests": 43,
+  "requests": 45,
   "blocked_403": 0,
   "events": 22,
   "errors": []
@@ -17,15 +17,40 @@
    "start": "2027-01-05",
    "end": "2027-01-10",
    "status": "registration_closed",
-   "por_entries": [],
+   "por_entries": [
+    {
+     "section": "main",
+     "pos": 5,
+     "mark": "",
+     "players": [
+      {
+       "name": "Mafalda Marques Fernandes",
+       "nat": "POR",
+       "points": 293
+      },
+      {
+       "name": "Patricia Ribeiro",
+       "nat": "POR",
+       "points": null
+      }
+     ],
+     "pr": false,
+     "team_points": null,
+     "gender": "W"
+    }
+   ],
    "por_matches": [],
    "por_draws": [],
    "entry_lists": {
     "M": {
-     "pdf": null
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/11/Entry-list-Fip-Gold-Punta-del-Este-M-v3.pdf",
+     "updated": "28/12/2026 H 05:04 PM",
+     "n_teams": 30
     },
     "W": {
-     "pdf": null
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/11/Entry-list-Fip-Gold-Punta-del-Este-W-v3.pdf",
+     "updated": "28/12/2026 H 05:04 PM",
+     "n_teams": 20
     }
    },
    "draw_pdfs": {},
@@ -60,14 +85,14 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-australian-padel-open-2027/",
-   "slug": "fip-silver-australian-padel-open-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
-   "end": "2027-01-24",
+   "end": "2027-01-23",
    "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
@@ -86,14 +111,14 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-australian-padel-open-2027/",
+   "slug": "fip-silver-australian-padel-open-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
-   "end": "2027-01-23",
+   "end": "2027-01-24",
    "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
@@ -294,12 +319,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE ANTALYA I",
-   "url": "https://www.padelfip.com/events/fip-bronze-antalya-ii-2027/",
-   "slug": "fip-bronze-antalya-ii-2027",
+   "name": "FIP SILVER SAO JOAO DA MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
+   "slug": "fip-silver-sao-joao-da-madeira-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Antalya - Turkey",
+   "category": "Silver",
+   "location": "Sao joao da madeira - Portugal",
    "start": "2027-02-08",
    "end": "2027-02-14",
    "status": "registration_open",
@@ -320,12 +345,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER SAO JOAO DA MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
-   "slug": "fip-silver-sao-joao-da-madeira-2027",
+   "name": "FIP BRONZE ANTALYA I",
+   "url": "https://www.padelfip.com/events/fip-bronze-antalya-ii-2027/",
+   "slug": "fip-bronze-antalya-ii-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Sao joao da madeira - Portugal",
+   "category": "Bronze",
+   "location": "Antalya - Turkey",
    "start": "2027-02-08",
    "end": "2027-02-14",
    "status": "registration_open",
@@ -364,12 +389,12 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
-   "slug": "fip-bronze-madeira-2027",
+   "name": "FIP SILVER ABIDJAN I",
+   "url": "https://www.padelfip.com/events/fip-silver-abidjan-i-2027/",
+   "slug": "fip-silver-abidjan-i-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Madeira - Portugal",
+   "category": "Silver",
+   "location": "Abidjan - Ivory Coast",
    "start": "2027-02-15",
    "end": "2027-02-21",
    "status": "registration_not_open",
@@ -400,32 +425,14 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER ABIDJAN I",
-   "url": "https://www.padelfip.com/events/fip-silver-abidjan-i-2027/",
-   "slug": "fip-silver-abidjan-i-2027",
+   "name": "FIP BRONZE MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
+   "slug": "fip-bronze-madeira-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Abidjan - Ivory Coast",
+   "category": "Bronze",
+   "location": "Madeira - Portugal",
    "start": "2027-02-15",
    "end": "2027-02-21",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP PLATINUM EGYPT",
-   "url": "https://www.padelfip.com/events/fip-platinum-egypt-2027/",
-   "slug": "fip-platinum-egypt-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Platinum",
-   "location": "Tbc - Egypt",
-   "start": "2027-02-22",
-   "end": "2027-02-28",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -442,24 +449,6 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "Dar Es Salaam - Tanzania",
-   "start": "2027-02-22",
-   "end": "2027-02-28",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE COMUNIDAD VALENCIANA II",
-   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-ii-2027/",
-   "slug": "fip-bronze-comunidad-valenciana-ii-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Tbc - Spain",
    "start": "2027-02-22",
    "end": "2027-02-28",
    "status": "registration_not_open",
@@ -490,12 +479,48 @@
    "warnings": []
   },
   {
+   "name": "FIP BRONZE COMUNIDAD VALENCIANA II",
+   "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-ii-2027/",
+   "slug": "fip-bronze-comunidad-valenciana-ii-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Tbc - Spain",
+   "start": "2027-02-22",
+   "end": "2027-02-28",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
    "name": "FIP BRONZE AGRIGENTO",
    "url": "https://www.padelfip.com/events/fip-bronze-agrigento-2027/",
    "slug": "fip-bronze-agrigento-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "Agrigento - Italy",
+   "start": "2027-02-22",
+   "end": "2027-02-28",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP PLATINUM EGYPT",
+   "url": "https://www.padelfip.com/events/fip-platinum-egypt-2027/",
+   "slug": "fip-platinum-egypt-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Platinum",
+   "location": "Tbc - Egypt",
    "start": "2027-02-22",
    "end": "2027-02-28",
    "status": "registration_not_open",
