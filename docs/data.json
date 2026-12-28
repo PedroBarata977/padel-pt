@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-28T07:55:05+00:00",
- "fip_generated_at": "2026-12-28T07:05:37+00:00",
+ "generated_at": "2026-12-28T12:06:23+00:00",
+ "fip_generated_at": "2026-12-28T12:05:47+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
   "blocked_403": 0,
   "events": 22,
   "fip": {
-   "requests": 31,
+   "requests": 43,
    "blocked_403": 0,
    "events": 22,
    "errors": []
   },
-  "fip_age_hours": 0.8,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -69,14 +69,14 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
-   "url": "https://www.padelfip.com/events/fip-silver-australian-padel-open-2027/",
-   "slug": "fip-silver-australian-padel-open-2027",
+   "name": "FIP SILVER CAEN",
+   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
+   "slug": "fip-silver-caen-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Melbourne - Australia",
+   "location": "Caen - France",
    "start": "2027-01-18",
-   "end": "2027-01-24",
+   "end": "2027-01-23",
    "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
@@ -95,14 +95,14 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER CAEN",
-   "url": "https://www.padelfip.com/events/fip-silver-caen-2027/",
-   "slug": "fip-silver-caen-2027",
+   "name": "FIP SILVER AUSTRALIAN PADEL OPEN",
+   "url": "https://www.padelfip.com/events/fip-silver-australian-padel-open-2027/",
+   "slug": "fip-silver-australian-padel-open-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
-   "location": "Caen - France",
+   "location": "Melbourne - Australia",
    "start": "2027-01-18",
-   "end": "2027-01-23",
+   "end": "2027-01-24",
    "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
@@ -147,9 +147,9 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP GOLD NAIROBI",
-   "url": "https://www.padelfip.com/events/fip-gold-nairobi-2027/",
-   "slug": "fip-gold-nairobi-2027",
+   "name": "FIP GOLD QUEEN DELI NAIROBI",
+   "url": "https://www.padelfip.com/events/fip-gold-queen-deli-nairobi-2027/",
+   "slug": "fip-gold-queen-deli-nairobi-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Gold",
    "location": "Nairobi - Kenya",
@@ -199,12 +199,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER DUBAI",
-   "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
-   "slug": "fip-silver-dubai-2027",
+   "name": "FIP BRONZE SIRACUSA",
+   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
+   "slug": "fip-bronze-siracusa",
    "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Dubai - United Arab Emirates",
+   "category": "Bronze",
+   "location": "Siracusa - Italy",
    "start": "2027-02-01",
    "end": "2027-02-07",
    "status": "registration_open",
@@ -225,12 +225,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE SIRACUSA",
-   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
-   "slug": "fip-bronze-siracusa",
+   "name": "FIP SILVER DUBAI",
+   "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
+   "slug": "fip-silver-dubai-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Siracusa - Italy",
+   "category": "Silver",
+   "location": "Dubai - United Arab Emirates",
    "start": "2027-02-01",
    "end": "2027-02-07",
    "status": "registration_open",
@@ -259,14 +259,22 @@
    "location": "Espoo - Finland",
    "start": "2027-02-08",
    "end": "2027-02-14",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP BRONZE BOGOTÁ",
@@ -274,17 +282,25 @@
    "slug": "fip-bronze-bogota-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "BogotÁ - Colombia",
+   "location": "Bogotá - Colombia",
    "start": "2027-02-08",
    "end": "2027-02-14",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP BRONZE ANTALYA I",
@@ -295,14 +311,22 @@
    "location": "Antalya - Turkey",
    "start": "2027-02-08",
    "end": "2027-02-14",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "FIP SILVER SAO JOAO DA MADEIRA",
@@ -313,14 +337,22 @@
    "location": "Sao joao da madeira - Portugal",
    "start": "2027-02-08",
    "end": "2027-02-14",
-   "status": "registration_not_open",
+   "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
    "por_draws": [],
-   "entry_lists": {},
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
    "draw_pdfs": {},
    "oop": null,
-   "warnings": []
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
   },
   {
    "name": "ABU DHABI P1",
@@ -329,24 +361,6 @@
    "circuit": "Premier Padel",
    "category": "P1",
    "location": "Abu dhabi - United Arab Emirates",
-   "start": "2027-02-15",
-   "end": "2027-02-21",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
-   "slug": "fip-bronze-madeira-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Madeira - Portugal",
    "start": "2027-02-15",
    "end": "2027-02-21",
    "status": "registration_not_open",
@@ -385,6 +399,42 @@
    "location": "Abidjan - Ivory Coast",
    "start": "2027-02-15",
    "end": "2027-02-21",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
+   "slug": "fip-bronze-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Madeira - Portugal",
+   "start": "2027-02-15",
+   "end": "2027-02-21",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE DAR ES SALAAM",
+   "url": "https://www.padelfip.com/events/fip-bronze-dar-esq-salaam/",
+   "slug": "fip-bronze-dar-esq-salaam",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Dar Es Salaam - Tanzania",
+   "start": "2027-02-22",
+   "end": "2027-02-28",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -455,24 +505,6 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Platinum",
    "location": "Tbc - Egypt",
-   "start": "2027-02-22",
-   "end": "2027-02-28",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE DAR ES SALAAM",
-   "url": "https://www.padelfip.com/events/fip-bronze-dar-esq-salaam/",
-   "slug": "fip-bronze-dar-esq-salaam",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Dar Es Salaam - Tanzania",
    "start": "2027-02-22",
    "end": "2027-02-28",
    "status": "registration_not_open",
