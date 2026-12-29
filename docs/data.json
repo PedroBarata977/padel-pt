@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-29T10:41:54+00:00",
- "fip_generated_at": "2026-12-29T07:05:46+00:00",
+ "generated_at": "2026-12-29T12:06:19+00:00",
+ "fip_generated_at": "2026-12-29T12:05:50+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
   "blocked_403": 0,
   "events": 22,
   "fip": {
-   "requests": 43,
+   "requests": 45,
    "blocked_403": 0,
    "events": 22,
    "errors": []
   },
-  "fip_age_hours": 3.6,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -52,12 +52,12 @@
    "por_draws": [],
    "entry_lists": {
     "M": {
-     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/11/Entry-list-Fip-Gold-Punta-del-Este-M-v3.pdf",
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/11/Entry-list-Fip-Gold-Punta-del-Este-M-v5.pdf",
      "updated": "28/12/2026 H 05:04 PM",
      "n_teams": 30
     },
     "W": {
-     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/11/Entry-list-Fip-Gold-Punta-del-Este-W-v3.pdf",
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/11/Entry-list-Fip-Gold-Punta-del-Este-W-v5.pdf",
      "updated": "28/12/2026 H 05:04 PM",
      "n_teams": 20
     }
@@ -224,12 +224,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER DUBAI",
-   "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
-   "slug": "fip-silver-dubai-2027",
+   "name": "FIP BRONZE SIRACUSA",
+   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
+   "slug": "fip-bronze-siracusa",
    "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Dubai - United Arab Emirates",
+   "category": "Bronze",
+   "location": "Siracusa - Italy",
    "start": "2027-02-01",
    "end": "2027-02-07",
    "status": "registration_open",
@@ -250,12 +250,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE SIRACUSA",
-   "url": "https://www.padelfip.com/events/fip-bronze-siracusa/",
-   "slug": "fip-bronze-siracusa",
+   "name": "FIP SILVER DUBAI",
+   "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
+   "slug": "fip-silver-dubai-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Siracusa - Italy",
+   "category": "Silver",
+   "location": "Dubai - United Arab Emirates",
    "start": "2027-02-01",
    "end": "2027-02-07",
    "status": "registration_open",
