@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-29T02:16:47+00:00",
- "fip_generated_at": "2026-12-28T22:05:54+00:00",
+ "generated_at": "2026-12-29T07:06:10+00:00",
+ "fip_generated_at": "2026-12-29T07:05:46+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
   "blocked_403": 0,
   "events": 22,
   "fip": {
-   "requests": 45,
+   "requests": 43,
    "blocked_403": 0,
    "events": 22,
    "errors": []
   },
-  "fip_age_hours": 4.2,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -328,12 +328,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER SAO JOAO DA MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
-   "slug": "fip-silver-sao-joao-da-madeira-2027",
+   "name": "FIP BRONZE ANTALYA I",
+   "url": "https://www.padelfip.com/events/fip-bronze-antalya-ii-2027/",
+   "slug": "fip-bronze-antalya-ii-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Sao joao da madeira - Portugal",
+   "category": "Bronze",
+   "location": "Antalya - Turkey",
    "start": "2027-02-08",
    "end": "2027-02-14",
    "status": "registration_open",
@@ -354,12 +354,12 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE ANTALYA I",
-   "url": "https://www.padelfip.com/events/fip-bronze-antalya-ii-2027/",
-   "slug": "fip-bronze-antalya-ii-2027",
+   "name": "FIP SILVER SAO JOAO DA MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
+   "slug": "fip-silver-sao-joao-da-madeira-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Antalya - Turkey",
+   "category": "Silver",
+   "location": "Sao joao da madeira - Portugal",
    "start": "2027-02-08",
    "end": "2027-02-14",
    "status": "registration_open",
