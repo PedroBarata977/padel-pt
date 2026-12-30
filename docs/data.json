@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:06:08+00:00",
+ "generated_at": "2026-12-30T21:56:43+00:00",
  "fip_generated_at": "2026-12-30T17:05:45+00:00",
  "target": "POR",
  "stats": {
@@ -12,7 +12,7 @@
    "events": 22,
    "errors": []
   },
-  "fip_age_hours": 0.0,
+  "fip_age_hours": 4.8,
   "errors": []
  },
  "events": [
