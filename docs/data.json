@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-30T15:56:19+00:00",
- "fip_generated_at": "2026-12-30T12:05:50+00:00",
+ "generated_at": "2026-12-30T17:06:08+00:00",
+ "fip_generated_at": "2026-12-30T17:05:45+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
   "blocked_403": 0,
   "events": 22,
   "fip": {
-   "requests": 45,
+   "requests": 43,
    "blocked_403": 0,
    "events": 22,
    "errors": []
   },
-  "fip_age_hours": 3.8,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -146,32 +146,6 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP BRONZE VALENCIA",
-   "url": "https://www.padelfip.com/events/fip-bronze-valencia-2027/",
-   "slug": "fip-bronze-valencia-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Valencia - Spain",
-   "start": "2027-01-25",
-   "end": "2027-01-31",
-   "status": "registration_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {
-    "M": {
-     "pdf": null
-    },
-    "W": {
-     "pdf": null
-    }
-   },
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": [],
-   "registration_text": "Registration Deadline:"
-  },
-  {
    "name": "FIP GOLD QUEEN DELI NAIROBI",
    "url": "https://www.padelfip.com/events/fip-gold-queen-deli-nairobi-2027/",
    "slug": "fip-gold-queen-deli-nairobi-2027",
@@ -224,14 +198,14 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER DUBAI",
-   "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
-   "slug": "fip-silver-dubai-2027",
+   "name": "FIP BRONZE VALENCIA",
+   "url": "https://www.padelfip.com/events/fip-bronze-valencia-2027/",
+   "slug": "fip-bronze-valencia-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Dubai - United Arab Emirates",
-   "start": "2027-02-01",
-   "end": "2027-02-07",
+   "category": "Bronze",
+   "location": "Paterna - Spain",
+   "start": "2027-01-26",
+   "end": "2027-01-30",
    "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
@@ -258,6 +232,32 @@
    "location": "Siracusa - Italy",
    "start": "2027-02-01",
    "end": "2027-02-07",
+   "status": "registration_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
+  },
+  {
+   "name": "FIP SILVER DUBAI",
+   "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
+   "slug": "fip-silver-dubai-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Dubai - United Arab Emirates",
+   "start": "2027-02-08",
+   "end": "2027-02-13",
    "status": "registration_open",
    "por_entries": [],
    "por_matches": [],
@@ -488,14 +488,32 @@
    "warnings": []
   },
   {
+   "name": "FIP BRONZE VIÑA DEL MAR",
+   "url": "https://www.padelfip.com/events/fip-bronze-vina-del-mar-2027/",
+   "slug": "fip-bronze-vina-del-mar-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "ViÑa del mar - Chile",
+   "start": "2027-02-22",
+   "end": "2027-02-28",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
    "name": "FIP BRONZE COMUNIDAD VALENCIANA II",
    "url": "https://www.padelfip.com/events/fip-bronze-comunidad-valenciana-ii-2027/",
    "slug": "fip-bronze-comunidad-valenciana-ii-2027",
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
-   "location": "Tbc - Spain",
-   "start": "2027-02-22",
-   "end": "2027-02-28",
+   "location": "Alzira - Spain",
+   "start": "2027-02-23",
+   "end": "2027-02-27",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -512,25 +530,7 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "Agrigento - Italy",
-   "start": "2027-02-22",
-   "end": "2027-02-28",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE VIÑA DEL MAR",
-   "url": "https://www.padelfip.com/events/fip-bronze-vina-del-mar-2027/",
-   "slug": "fip-bronze-vina-del-mar-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "ViÑa del mar - Chile",
-   "start": "2027-02-22",
+   "start": "2027-02-24",
    "end": "2027-02-28",
    "status": "registration_not_open",
    "por_entries": [],
