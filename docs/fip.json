@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:05:46+00:00",
+ "generated_at": "2026-12-30T07:05:47+00:00",
  "stats": {
   "requests": 43,
   "blocked_403": 0,
@@ -267,6 +267,32 @@
    "registration_text": "Registration Deadline:"
   },
   {
+   "name": "FIP SILVER ESPOO",
+   "url": "https://www.padelfip.com/events/fip-silver-espoo-2027/",
+   "slug": "fip-silver-espoo-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Espoo - Finland",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
+   "status": "registration_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
+  },
+  {
    "name": "FIP BRONZE BOGOTÁ",
    "url": "https://www.padelfip.com/events/fip-bronze-bogota-2027/",
    "slug": "fip-bronze-bogota-2027",
@@ -325,32 +351,6 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Silver",
    "location": "Sao joao da madeira - Portugal",
-   "start": "2027-02-08",
-   "end": "2027-02-14",
-   "status": "registration_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {
-    "M": {
-     "pdf": null
-    },
-    "W": {
-     "pdf": null
-    }
-   },
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": [],
-   "registration_text": "Registration Deadline:"
-  },
-  {
-   "name": "FIP SILVER ESPOO",
-   "url": "https://www.padelfip.com/events/fip-silver-espoo-2027/",
-   "slug": "fip-silver-espoo-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Espoo - Finland",
    "start": "2027-02-08",
    "end": "2027-02-14",
    "status": "registration_open",
