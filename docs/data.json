@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T17:06:11+00:00",
- "fip_generated_at": "2027-01-01T17:05:49+00:00",
+ "generated_at": "2027-01-01T22:06:12+00:00",
+ "fip_generated_at": "2027-01-01T22:05:50+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
   "blocked_403": 0,
   "events": 27,
   "fip": {
-   "requests": 43,
+   "requests": 44,
    "blocked_403": 0,
    "events": 27,
    "errors": []
@@ -29,7 +29,7 @@
    "por_entries": [
     {
      "section": "main",
-     "pos": 5,
+     "pos": 4,
      "mark": "",
      "players": [
       {
@@ -57,9 +57,9 @@
      "n_teams": 29
     },
     "W": {
-     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/11/Entry-list-Fip-Gold-Punta-del-Este-W-v7.pdf",
-     "updated": "31/12/2026 H 17:20 PM",
-     "n_teams": 20
+     "pdf": "https://www.padelfip.com/wp-content/uploads/2026/11/Entry-list-Fip-Gold-Punta-del-Este-W-v8.pdf",
+     "updated": "01/01/2026 H 18:35 PM",
+     "n_teams": 19
     }
    },
    "draw_pdfs": {},
@@ -398,24 +398,6 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
-   "slug": "fip-bronze-madeira-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Madeira - Portugal",
-   "start": "2027-02-15",
-   "end": "2027-02-21",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
    "name": "FIP BRONZE INDONESIA I",
    "url": "https://www.padelfip.com/events/fip-bronze-indonesia-i-2027/",
    "slug": "fip-bronze-indonesia-i-2027",
@@ -452,14 +434,14 @@
    "warnings": []
   },
   {
-   "name": "FIP PLATINUM EGYPT",
-   "url": "https://www.padelfip.com/events/fip-platinum-egypt-2027/",
-   "slug": "fip-platinum-egypt-2027",
+   "name": "FIP BRONZE MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-bronze-madeira-2027/",
+   "slug": "fip-bronze-madeira-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Platinum",
-   "location": "Tbc - Egypt",
-   "start": "2027-02-22",
-   "end": "2027-02-28",
+   "category": "Bronze",
+   "location": "Madeira - Portugal",
+   "start": "2027-02-15",
+   "end": "2027-02-21",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -494,6 +476,24 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "ViÑa del mar - Chile",
+   "start": "2027-02-22",
+   "end": "2027-02-28",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP PLATINUM EGYPT",
+   "url": "https://www.padelfip.com/events/fip-platinum-egypt-2027/",
+   "slug": "fip-platinum-egypt-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Platinum",
+   "location": "Tbc - Egypt",
    "start": "2027-02-22",
    "end": "2027-02-28",
    "status": "registration_not_open",
