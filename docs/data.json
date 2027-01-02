@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T11:15:05+00:00",
- "fip_generated_at": "2027-01-02T07:05:49+00:00",
+ "generated_at": "2027-01-02T12:06:09+00:00",
+ "fip_generated_at": "2027-01-02T12:05:48+00:00",
  "target": "POR",
  "stats": {
   "requests": 0,
@@ -12,7 +12,7 @@
    "events": 27,
    "errors": []
   },
-  "fip_age_hours": 4.2,
+  "fip_age_hours": 0.0,
   "errors": []
  },
  "events": [
@@ -250,6 +250,32 @@
    "registration_text": "Registration Deadline:"
   },
   {
+   "name": "FIP SILVER SAO JOAO DA MADEIRA",
+   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
+   "slug": "fip-silver-sao-joao-da-madeira-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Sao joao da madeira - Portugal",
+   "start": "2027-02-08",
+   "end": "2027-02-14",
+   "status": "registration_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {
+    "M": {
+     "pdf": null
+    },
+    "W": {
+     "pdf": null
+    }
+   },
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": [],
+   "registration_text": "Registration Deadline:"
+  },
+  {
    "name": "FIP SILVER DUBAI",
    "url": "https://www.padelfip.com/events/fip-silver-dubai-2027/",
    "slug": "fip-silver-dubai-2027",
@@ -354,38 +380,30 @@
    "registration_text": "Registration Deadline:"
   },
   {
-   "name": "FIP SILVER SAO JOAO DA MADEIRA",
-   "url": "https://www.padelfip.com/events/fip-silver-sao-joao-da-madeira-2027/",
-   "slug": "fip-silver-sao-joao-da-madeira-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Sao joao da madeira - Portugal",
-   "start": "2027-02-08",
-   "end": "2027-02-14",
-   "status": "registration_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {
-    "M": {
-     "pdf": null
-    },
-    "W": {
-     "pdf": null
-    }
-   },
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": [],
-   "registration_text": "Registration Deadline:"
-  },
-  {
    "name": "ABU DHABI P1",
    "url": "https://www.padelfip.com/events/abu-dhabi-p1-2027/",
    "slug": "abu-dhabi-p1-2027",
    "circuit": "Premier Padel",
    "category": "P1",
    "location": "Abu dhabi - United Arab Emirates",
+   "start": "2027-02-15",
+   "end": "2027-02-21",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP SILVER ABIDJAN I",
+   "url": "https://www.padelfip.com/events/fip-silver-abidjan-i-2027/",
+   "slug": "fip-silver-abidjan-i-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Silver",
+   "location": "Abidjan - Ivory Coast",
    "start": "2027-02-15",
    "end": "2027-02-21",
    "status": "registration_not_open",
@@ -434,14 +452,14 @@
    "warnings": []
   },
   {
-   "name": "FIP SILVER ABIDJAN I",
-   "url": "https://www.padelfip.com/events/fip-silver-abidjan-i-2027/",
-   "slug": "fip-silver-abidjan-i-2027",
+   "name": "FIP BRONZE VIÑA DEL MAR",
+   "url": "https://www.padelfip.com/events/fip-bronze-vina-del-mar-2027/",
+   "slug": "fip-bronze-vina-del-mar-2027",
    "circuit": "CUPRA FIP Tour",
-   "category": "Silver",
-   "location": "Abidjan - Ivory Coast",
-   "start": "2027-02-15",
-   "end": "2027-02-21",
+   "category": "Bronze",
+   "location": "ViÑa del mar - Chile",
+   "start": "2027-02-22",
+   "end": "2027-02-28",
    "status": "registration_not_open",
    "por_entries": [],
    "por_matches": [],
@@ -476,24 +494,6 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "Dar Es Salaam - Tanzania",
-   "start": "2027-02-22",
-   "end": "2027-02-28",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE VIÑA DEL MAR",
-   "url": "https://www.padelfip.com/events/fip-bronze-vina-del-mar-2027/",
-   "slug": "fip-bronze-vina-del-mar-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "ViÑa del mar - Chile",
    "start": "2027-02-22",
    "end": "2027-02-28",
    "status": "registration_not_open",
@@ -560,42 +560,6 @@
    "warnings": []
   },
   {
-   "name": "FIP BRONZE HOUTEN",
-   "url": "https://www.padelfip.com/events/fip-bronze-houten-2027/",
-   "slug": "fip-bronze-houten-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Houten - Netherlands",
-   "start": "2027-03-01",
-   "end": "2027-03-07",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
-   "name": "FIP BRONZE ROVATO",
-   "url": "https://www.padelfip.com/events/fip-bronze-rovato-2027/",
-   "slug": "fip-bronze-rovato-2027",
-   "circuit": "CUPRA FIP Tour",
-   "category": "Bronze",
-   "location": "Rovato - Italy",
-   "start": "2027-03-01",
-   "end": "2027-03-07",
-   "status": "registration_not_open",
-   "por_entries": [],
-   "por_matches": [],
-   "por_draws": [],
-   "entry_lists": {},
-   "draw_pdfs": {},
-   "oop": null,
-   "warnings": []
-  },
-  {
    "name": "FIP BRONZE SANTAREM",
    "url": "https://www.padelfip.com/events/fip-bronze-santarem-2027-2/",
    "slug": "fip-bronze-santarem-2027-2",
@@ -620,6 +584,42 @@
    "circuit": "CUPRA FIP Tour",
    "category": "Bronze",
    "location": "Heraklion - Greece",
+   "start": "2027-03-01",
+   "end": "2027-03-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE HOUTEN",
+   "url": "https://www.padelfip.com/events/fip-bronze-houten-2027/",
+   "slug": "fip-bronze-houten-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Houten - Netherlands",
+   "start": "2027-03-01",
+   "end": "2027-03-07",
+   "status": "registration_not_open",
+   "por_entries": [],
+   "por_matches": [],
+   "por_draws": [],
+   "entry_lists": {},
+   "draw_pdfs": {},
+   "oop": null,
+   "warnings": []
+  },
+  {
+   "name": "FIP BRONZE ROVATO",
+   "url": "https://www.padelfip.com/events/fip-bronze-rovato-2027/",
+   "slug": "fip-bronze-rovato-2027",
+   "circuit": "CUPRA FIP Tour",
+   "category": "Bronze",
+   "location": "Rovato - Italy",
    "start": "2027-03-01",
    "end": "2027-03-07",
    "status": "registration_not_open",
